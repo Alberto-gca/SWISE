@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Name=Swise
+Exec=./Desktop/.START.sh
+Icon=/home/gcs/Downloads/SWISE.png
+Terminal=true
+Type=Application
+Name[es_ES]=Mirzac

@@ -1,0 +1,1623 @@
+2024-11-08 09:17:55,188 [INFO] [WIFI] Connecting to WiFi server...
+2024-11-08 09:17:55,189 [INFO] [LTE] Connecting to LTE server...
+2024-11-08 09:17:55,190 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2024-11-08 09:17:55,194 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2024-11-08 09:17:55,195 [INFO] [NAVIGATION] Starting Nav Info Service...
+2024-11-08 09:17:55,204 [INFO] [MCU] Starting MCU reader...
+2024-11-08 09:17:55,215 [INFO] [WIFI] Connected to WiFi server
+2024-11-08 09:17:58,284 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:18:06,348 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:18:14,412 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:18:22,476 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:18:30,540 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:18:38,604 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:18:46,670 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:18:54,736 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:18:55,156 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:55,297 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:55,497 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:55,766 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:55,911 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,020 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,250 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,340 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,400 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,450 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,501 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,532 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,641 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,729 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,822 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:56,868 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:57,131 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:57,405 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:57,667 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:57,699 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:57,730 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:57,894 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:57,926 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:57,947 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:57,989 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:58,020 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:58,051 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:58,208 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:58,352 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:58,589 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:58,632 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:59,021 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:59,053 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:59,272 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:59,430 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:18:59,532 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:19:00,667 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:19:00,844 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:19:00,978 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:19:01,474 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:19:02,796 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:19:10,864 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:19:14,406 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2024-11-08 09:19:14,929 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2024-11-08 09:19:15,453 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2024-11-08 09:19:15,977 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2024-11-08 09:19:16,297 [ERROR] [WIFI] Error sending heartbeat: [Errno 32] Broken pipe
+2024-11-08 09:19:16,298 [INFO] [WIFI] Connecting to WiFi server...
+2024-11-08 09:19:18,924 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:19:26,988 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:28:29,203 [INFO] [WIFI] Connecting to WiFi server...
+2024-11-08 09:28:29,205 [INFO] [LTE] Connecting to LTE server...
+2024-11-08 09:28:29,206 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2024-11-08 09:28:29,209 [INFO] [NAVIGATION] Starting Nav Info Service...
+2024-11-08 09:28:29,209 [INFO] [MCU] Starting MCU reader...
+2024-11-08 09:28:29,217 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2024-11-08 09:28:29,235 [ERROR] [MCU] Error reading line: 'utf-8' codec can't decode byte 0xc6 in position 9: invalid continuation byte
+2024-11-08 09:28:32,273 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:28:40,364 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:28:41,824 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:47,269 [INFO] [WIFI] Connected to WiFi server
+2024-11-08 09:28:48,428 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:28:50,376 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:52,385 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:54,908 [INFO] [VEHICLE] Mode set to: 1
+2024-11-08 09:28:54,913 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:54,939 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 2748388,3.42.0@S2:74040000,.000,.00000021020001000000,,.000;
+
+2024-11-08 09:28:55,027 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,0.0.000,.0000,.00000\rS27530nnnnnn000000,.000,.000,.000,.00000000000001\rS2', with message: 2747:1:.000,0.0.000,.0000,.00000S27530nnnnnn000000,.000,.000,.000,.00000000000001S2:73:200,.000,.000,.000.00000@:75::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:28:55,034 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '100000000,1111,;\n', with message: 0@W:77:100000000,1111,;
+
+2024-11-08 09:28:55,201 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:55,347 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: W7800nnnnnn000000,.000,.000,.000,.00000000000001@SW:77::,.00000,.0000,.000,.0000,.0,.000,,.000,.000,,,,;
+
+2024-11-08 09:28:55,570 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:55,878 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:55,942 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.0000000,.;\n', with message: 2747600000000@SW:87:200,.000,.000,.0000000,.;
+
+2024-11-08 09:28:56,073 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: ,00,.000,.000,.000,.00000000000001S27521:.000,.000,.00000,.00000S27570nnnnnn000000,.000,.000,.000,.00000000000001@S276::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:28:56,095 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:56,199 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\rS', with message: 27761400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@SW:81:10000000011110S:83:200,.000,.0000,.000.00,.;
+
+2024-11-08 09:28:56,252 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:56,303 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:56,492 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:28:56,494 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '100,,,,,,,,,;\n', with message: ,,,00@SW:92:100,,,,,,,,,;
+
+2024-11-08 09:28:56,598 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00,.000,.00000@S27191:,,,,,0,,,,,,,;
+
+2024-11-08 09:28:56,634 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: ,0,.00000,.00000@W:96::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:28:56,723 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: :2::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,00@SW:93:10000000011110@S272470000,.00000,,,,,,,,,,.0@W:95:200,.00000,.00000,0000,.;
+
+2024-11-08 09:28:56,806 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0001@S27301400,.0,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:28:56,844 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: ,,,,,,,1111,0@SW:93::a,annn00000000000000@27321:00,.00000,.00000,0000000@W:97::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:28:56,917 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0.00000000000001@SW:93::,.000,.000,,.000000,.0000,.000,.0000,.000,.00000@SW:94:10000000011110S2795:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:28:57,416 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:57,641 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0.00000,.00000@28110nnnnnn000000,.000,.000,.000,.00000000000001@SW:06::,.000,.000,,.000,.000,,.000,.000,,00,.000,.00000@S28141:,,,,,,,,,,,,;
+
+2024-11-08 09:28:57,746 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 01400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@S28261:,,,,,,,,,,,,;
+
+2024-11-08 09:28:57,807 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 000,.00000,.00000@W:02::a,a,a,,,,,.000,0,.000,.000,.00000000000001@W:04::a,a,a,,,,,,,,,,,,,,;
+
+2024-11-08 09:28:57,859 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000,,,,,,,,,;\n', with message: @W:08:10000,,,,,,,,,;
+
+2024-11-08 09:28:57,950 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 84000000000,,,,,,,,,,,,,,,,,.0100,.0@SW2:08::00,,;
+
+2024-11-08 09:28:57,981 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: .00000000001@SW:800::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:28:58,050 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:58,085 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'annnn000000,.000,.000,.000,.00000000000001\r@SW', with message: 00::annnn000000,.000,.000,.000,.00000000000001@SW:01::,.000,.000,,.000,.000,,.000,.0000,.000,.000,,,,;
+
+2024-11-08 09:28:58,192 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: .,.000,.00000,0000,0S28720nnnnnn000000,.000,.000,.000,.00000000000001@SW:01::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:28:58,297 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 1@S28821400,.000,.,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:28:58,405 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0,.000,.00000000000001@S28991400,.000,.0000,.000,.000000,.000,,.000,.000,,,,;
+
+2024-11-08 09:28:58,443 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:58,509 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: 03140.000,.000,,.0,.00000,.000,.0000,.000,.0000@SW:091:,,,,,,,,,,,,;
+
+2024-11-08 09:28:58,740 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\r@S282770000,.00000,,,,,,,,,,.0\r@W17', with message: 00,000,.000,.0000,.000,.00000@SW:14:10000000011110@S282770000,.00000,,,,,,,,,,.0@W17:200,.000,.,.00000,0000,.;
+
+2024-11-08 09:28:58,766 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:58,819 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\r@S284', with message: :14:10000000011110@S284::a,a,a,,,,,,,,,,,,,,;
+
+2024-11-08 09:28:58,947 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: ,,.000,.000,.000,.00000000000000001@SW:16::.000,.000,.000,.000,.000,,,22,22,.3@SW:17::.1-81,99;
+
+2024-11-08 09:28:58,949 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0000000,.000000,,,,,,,,,,,,,.0100,.0@SW:18::,,,,,,,;
+
+2024-11-08 09:28:58,957 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00,.0,.000,.00000,.00000@S28451:.000,.000,.000,.000,.0000000000000000,.,.000,;
+
+2024-11-08 09:28:59,211 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.,.00000,.00,.;\n', with message: .001@W:14:200,.000,.,.00000,.00,.;
+
+2024-11-08 09:28:59,247 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\rS8760nnnnnn000000,.000,.000,.000,.00000000,.0,;\n', with message: 00,.0,0.0,,.,.000,.0000,.000,.0000,.000,.00000@SW:15:10000000011110S8760nnnnnn000000,.000,.000,.000,.00000000,.0,;
+
+2024-11-08 09:28:59,331 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00,,.000,.000,,00,.000,.00000@S28811:,,,,,,,,,,,,;
+
+2024-11-08 09:28:59,564 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '300,.000,.0,.000,.000,.0000000000000000,.000,.00\r@28991', with message: :18:300,.000,.0,.000,.000,.0000000000000000,.000,.00@28991:.000,.00000,.0000000000@28060nnnnnn000000,.000,.000,.000,.00000000000001@S28031:.000,.0.000,.0000000000S2802140000,.000,,.000,00:,000000011110S:8020nnnnnn000000,.000,.000,.000,.0000000,.00,.0,;
+
+2024-11-08 09:28:59,674 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:59,777 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '2020nnnann00,0000,000,.000,.000,.000000,.0,.0,;\n', with message: 27:10000000011110@W2:2020nnnann00,0000,000,.000,.000,.000000,.0,.0,;
+
+2024-11-08 09:28:59,779 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:28:59,887 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,.000,.000,.000,.000,.0,.0,0000001\r@S28331', with message: 25::a,a,a,,,,.000,.000,.000,.000,.0,.0,0000001@S28331:.000,.000,.00000,.00000@28321400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@SW:27:10000000011110@W:8470nnnnnn000000,.000,.000,.000,.00000000000001@28481:.000,.0.000,.0000000,.;
+
+2024-11-08 09:28:59,954 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: @W:27::.0000.000,.000000210200,,,,,,.0100,.0@SW:28::,,,,,,,;
+
+2024-11-08 09:28:59,961 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.000000,.;\n', with message: 00000011110@SW:28:200,.000,.000,.000000,.;
+
+2024-11-08 09:28:59,974 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: .000,.000,.000,.000,.0000000000000000,.000,.00@W:20::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:00,003 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:00,143 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 631:0,.0.0,.000,.000.0,00@S28600nnnnnn00,,,.000,.000,.000,.000,.0,.000,.0,.0,;
+
+2024-11-08 09:29:00,287 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\r@W', with message: 00,.00000,000000@28740nnnnnn000000,.000,.000,.000,.00000000000001@W:29:10000000011110@W:2031:.000,.000.00000,0000,.;@28821400,.000,.0000,.000,.0,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:00,351 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:00,431 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:00,641 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:00,722 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0,.00000@W:33::,.000,.000,,.000,.000,,.000,.000,,.,.000,.00000@S28260nnnnnn000000,.000,.000,.000,.00000000000001@SW:35::.0000000,.000002100000;
+
+2024-11-08 09:29:00,813 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00000011110@28381:.000,.0,00,.00000,0000000@28381400,.000,.0000,.000,.0000,.0,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:00,885 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,.0,.000001@28461:,,,,,,,,,,,,;
+
+2024-11-08 09:29:00,929 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:00,969 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.0.000,.00.00000,.00000\r@W', with message: 284840000,.000,.0000002102000100000.00100,.0@SW:43600000000@S28441:.0.000,.00.00000,.00000@W:39:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:01,331 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:01,612 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,.0,.0000000000\r@W', with message: 000000,.000,.000,.000,.00000000000001@W:8101:.000,.000,.0,.0000000000@W:42::a,a,a,,,0000,.000,.000,.000,.00000000000001@28111:,,,,,,,,,,,,;
+
+2024-11-08 09:29:01,712 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:01,977 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: :47::.000,.000,.000,.000,.000,,,22,22,.3@SW:47370,3.22.6@SW:47::.0000000,.00,,,,,,,,,,,,,,,,,.0100,.0@S2844600000000@S28451:.000,.000,.00000,.00000@28450nnnnnn000000,.000,.000,.000,.00.0,.0,.0,.0,;
+
+2024-11-08 09:29:02,235 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.0.000,.0000000000\rS5', with message: 0000000011110@28611400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@28641:.000,.00000,.0000000000@28730nnnnnn000000,.000,.000,.000,.00000000000001@28771:.000,.0.000,.0000000000S5::a,a,a,,,,,.000,.0000,.00.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:02,444 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,0,.000,.000,.000,.00000000000001@S28991:,,00000,,,,,,;
+
+2024-11-08 09:29:02,491 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .0000;@0,.000.000,00,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:02,601 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0000,.00.000,,,0@28181:.000,.00.000,.0000000000@28140nnnnnn00000,.000,.000,.000,.00000000000001;
+
+2024-11-08 09:29:02,811 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.00000,.00000,000000\r@W', with message: 8:10000000011110S28211400,.000,.0000,.000,.0000,.000,.0000,.000,.00000251:200,.00000,.00000,000000@W:53::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:02,856 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0,.00000@28331:,,,,,,,,,,,,;
+
+2024-11-08 09:29:02,960 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '52,4.22.6\r@S257', with message: 00,0,.000,.000,.000,,,22,22,.3@SW:57:52,4.22.6@S257::.0000000,.00000,,,,,,01000000,,.000;
+
+2024-11-08 09:29:03,087 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\r@28511', with message: 000,.000,.00000,.00000@28550nnnnnn000000,.000,.000,.000,.00000000000001@W:58:10000000011110@28511:.000,.0.000,.0000000000@28600nnnnnn000000,.000,.000,.000,.00000000000001@S2866140000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:03,353 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,00000,.000,.000,.000,.00000000000001\r@SW288514,.00000,000,.0000.000,.00.0000,.000,.00000\rS8891', with message: 000000S2::a,a,a,,00000,.000,.000,.000,.00000000000001@SW288514,.00000,000,.0000.000,.00.0000,.000,.00000S8891:.000,,00,.00000,.00000@W:5840nnnna,,,,,.000,.000,.000,.000,.0,.0000001
+
+2024-11-08 09:29:03,469 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: S2:52::a,a,a,,,,,.000,.000,.000000,.0000000000,.01@SW:52::,.00.000,.0000,.000,.0000,.000,.0000,.000,.00000S:56:200,.000,.0000000,00000@W:57:nnnnnn000000,.000,.000,.000,.000000000000@W:59:1:,,,,,,,,,,,,;
+
+2024-11-08 09:29:03,605 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:03,628 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: @S28141400,.0,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:03,709 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0,.000,.00000@W:69::a,a,a,,,,,.000,.000,.0,.000,.00000000000001@W60:10000000011110@W2:63:200,.00.0.000,.0000.000,.;
+
+2024-11-08 09:29:03,845 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: .000000000001@S28381400,.000,.0000,.000,.0000,.000,.0000,.000,00,,,,@SW:66::a,a,a,,,,,,,,,,,,,,;
+
+2024-11-08 09:29:03,888 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:03,957 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,0,.00000@2845200,.000,.000,.000,.000,.000-.2-.202;
+
+2024-11-08 09:29:03,962 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: ,818@SW:68::.00000000,,,,,,,,,,,,01000000,,.000;
+
+2024-11-08 09:29:04,055 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0000000000000,.000,.00@W:62::annnnn000000,.000,.000,.000,.00000000000001@28581:.000,.0.000,.0000000000@28531400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@W:67::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:04,376 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: .000,.00000,0000000@28841400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@W:69::nnnnnn000000,.000,.000,.00000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:04,491 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.00.000,.000000000\r@28921400,.000,.0000,.000,.0000,.000,.0000,.000,.00000\r@W', with message: 01:.000,.000,.00000,.00000S600nnnnnn000000,.000,.000,.000,.00000000000001@S28931:.000,.00.000,.000000000@28921400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@W:70::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:04,556 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:29:04,589 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 400000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;@W:70::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:04,710 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '0nnnnnn000000,.000,.000,.000,.00000000000001\r@28281', with message: 000,.000,,.00000,.00000@W:71:0nnnnnn000000,.000,.000,.000,.00000000000001@28281:,,,,,,,,1110@S2873:20000,.000,.0000000,.;
+
+2024-11-08 09:29:04,811 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:04,916 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000,,,,,,,110\r@28481', with message: 000,.000,.0000,.000,.00000@28450nnnnnn000000,.000,.000,.000,.00000000000001@SW:73:10000,,,,,,,110@28481:.000,.00000,.00000000,.;
+
+2024-11-08 09:29:04,996 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 2840341-95,81;@SW:79::.00,.00000,,,,,,,,,,,,,,,,,,.0100,.0@SW:79:20.00,.000,.00000,.00000@28551400,.000,.0000,.000,.0000,.000,.0000,00,.000,,,,;
+
+2024-11-08 09:29:05,015 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.00000\r@W', with message: ,@SW:71:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.00000@W:73::a,a,a,,,,,.000,.000,.000,.000,.0,.000000001@S28561:,,,,,,,,,,,,;
+
+2024-11-08 09:29:05,124 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 00,.000,.00000@W:73::a,a,a,,,,,.000000,.000,.000,.00000000000001@S28651:,,,,,,,,,,,,;
+
+2024-11-08 09:29:05,176 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:05,388 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:05,505 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0,.00000,.00000S:81::a,a,a,,0,00,0,.000,.000,.000,.00000000000001@SW:81:200,.0,00,.000,.0000000.;
+
+2024-11-08 09:29:05,554 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,.000,.000,.00.0000000000000000,.000,.00@28051400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@28080nnnnnn000000,.000,.000,.000,.0000000.0,.0,;
+
+2024-11-08 09:29:05,621 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 28181:.000,.000,.00000,.00000@28171400,.000,.0000,.000,.0000,.000,.0000,.000,.0,,,,;
+
+2024-11-08 09:29:05,724 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:05,876 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:05,974 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,.00000,.00000\r@2848200,.000,.000,.000,.000,.000-.2-.202;\n', with message: :421:.000,.000,.00000,.00000@2848200,.000,.000,.000,.000,.000-.2-.202;
+
+2024-11-08 09:29:06,015 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:06,102 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:06,366 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: @S28841400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@W:88::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:06,482 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: ,.000,.0000000000@W:85::,.000,.000,,.000,.000,,.000,.000,,.000000,.00000@W:89::a,a,nn000000,.000,.000,.000,.00000000000.01@W:9001:.000,.00000,.00000000,.;
+
+2024-11-08 09:29:06,547 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:06,599 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: 0.00000,.00000@W:9191:,,,,,,,,,,,,;
+
+2024-11-08 09:29:06,654 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '8181400,.000,.0000,.000,.0000,.000,.000000,.000,,,,;\n', with message: .0,.000,.000,.00000000000001@2895:20,0,.000,.00000,.00000@W:8181400,.000,.0000,.000,.0000,.000,.000000,.000,,,,;
+
+2024-11-08 09:29:06,702 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00,.000,.000,.0000000000001@SW28221:.000,.00000,.0000000,.;
+
+2024-11-08 09:29:06,746 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.0000000,.;\n', with message: 00000001@SW:96:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:06,980 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: ,,;@SW:98::.000,.000,.000,.000,.000,,,22,22,.3@S28433814-83,94;
+
+2024-11-08 09:29:07,006 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 00000000,,,,,,,,,,,,,,,,,,.0100,.0S:91::a,a,a,,,,,0,.000,.000,.000,.0000000000,.01@SW:92::,,,,,,,;
+
+2024-11-08 09:29:07,221 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,.00000,.00000\rS2711', with message: ,.000,.00000000000001@SW:921:.000,.000,.00000,.00000S2711:,,,,,,,,,,,,;
+
+2024-11-08 09:29:07,594 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00000@W:9090nnnnnn0,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:07,706 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:07,749 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:07,852 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: @29380nnnnnn000000,.000,.000,.000,.00000000000001@SW:01::,.000,.000,,.000,.000,,.000,.000,,.000,.00.00000@W:9361:.000,.00000,.0000000000@29320nnnnnn000000,.000,.000,.000,.00000000000001@S29381:,,,,,,,,,,,,;
+
+2024-11-08 09:29:08,032 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:08,335 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:08,494 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:08,549 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '300,.000,.000,0,.000,.0000000000000000,.,00,.00\r@SW', with message: 2:15:300,.000,.000,0,.000,.0000000000000000,.,00,.00@SW:16:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:08,649 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: annnn000000,.000,.000,.000,.00000000000001@SW:15::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:08,904 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0,.0.,.000,.000,.00000000000001@S29381400,.000,.0000,.000,.0000,.000,.0000,.000,.0,,,00@SW:17::a,a,a,,,,,,0000000,.;S:1140nnnnnn000000,.000,.000,.000,.0000.0,.0,.0,;
+
+2024-11-08 09:29:08,972 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0,.000,.000,.0000,.000,.0,.0,.0,.0,1@SW:17::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:09,016 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.4-83,044\r@S295740000,.00000,,,,,,,,,,,,,,,,,,.0100,.0\r@29540nnnnnn000000,.000,.000,.000,.0,.0,.0,.0,.0,;\n', with message: ,22,.3@S290::.4-83,044@S295740000,.00000,,,,,,,,,,,,,,,,,,.0100,.0@29540nnnnnn000000,.000,.000,.000,.0,.0,.0,.0,.0,;
+
+2024-11-08 09:29:09,017 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0,,,00@S29501:,,,,,,,,,,,,;
+
+2024-11-08 09:29:09,292 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: :18::,.000,.0,.0000,.000,.0000,.000,.0000,.000,.00000@29861:.000,.000,0,.000.00,.;
+
+2024-11-08 09:29:09,489 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,0,.00000,.00000\r@', with message: 2,0,.000,.00000,.00000S29870nnnnnn000000,.000,.000,.000,.00000000000001@S29821400,.000,.0000,.000,.000000,.0000@W:11:200,.000,0,.00000,.00000@:14::a,a,a,,,,,.000,.000,.0,.000,.00000000000001@SW:14:10000000011110S29951:.000,.000,00.000000000@2991:a,a,a,,,,,.000,.000,.000,.000,.0,.0,0.00000@29971400,.000,.0000,.000,.0000,.000,.00,.000,.000,,,,;
+
+2024-11-08 09:29:09,605 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00@S29191:.000,.000,.00000,0000,.;
+
+2024-11-08 09:29:09,709 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:09,759 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:09,814 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: :21::,.000,.000,,.000,.,.0000,.000,.0000,.000,.00000@SW:22:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:09,867 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .000,.00000,.00000@S29375nnnnnn0000001,,,,,,,;
+
+2024-11-08 09:29:09,968 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 000,0,.000,.000000000000001@SW29451:,,000,,,,,,,;
+
+2024-11-08 09:29:10,024 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.0000000,.000010210200010,0,,.0100,.0\r@29510nnnnnn00000,.000,.000,.000,.0000000,0000001\r@S29561400,.000,.0000,.000,.0000,.000,.0000,.000,.00000\r@S2', with message: W2959::.0000000,.000010210200010,0,,.0100,.0@29510nnnnnn00000,.000,.000,.000,.0000000,0000001@S29561400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@S2:95261,,,,,,,;
+
+2024-11-08 09:29:10,073 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110@SW', with message: W:27:10000000011110@SW:28:200,.,.0,.0000000,0000,.;
+
+2024-11-08 09:29:10,128 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.0000000,.;\n', with message: 29601400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@SW:23:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:10,228 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:10,333 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0,.00000@S29881:.000,.0,.000,.0000000,.;
+
+2024-11-08 09:29:10,479 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:10,534 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: ,@SW:33::,.000,.000,,.000,.000,,.000000,.0000,.000,.00000@SW:34:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:10,580 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:10,740 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: nn000000,.000,.000,.00,.00000000000001@SW2:933::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:10,764 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:11,051 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,00,.000,.000,.0,,,,,,,,,,,.000,.000,;\n', with message: @W:371:.000,.000,00,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:11,191 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .0000.00000S29660nnnnnn000000,.000,.000,.000,.00000000000001@S2971:,,,,,,,,,,,,;
+
+2024-11-08 09:29:11,356 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:11,420 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:11,570 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:11,738 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:11,891 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.00000,.0000.000,.;\n', with message: :nnnnnn000000160000000@29401:.000,.00000,.0000.000,.;
+
+2024-11-08 09:29:11,941 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\r@29411200,.0,0.,.000,.00000000,.;\n', with message: :42:10000000011110@29411200,.0,0.,.000,.00000000,.;
+
+2024-11-08 09:29:11,973 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: S29470aaa.000,.000,.000,.00000000000001@SW9431400,.000,.0000,.000,.0000,0,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:12,031 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:12,118 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '300,.000,.000,.00000,.0000000000000000,.000,.00\r920nnnnnn000000,.0,.000,.000,.000,.0,.0,.00001\r', with message: :47:300,.000,.000,.00000,.0000000000000000,.000,.00920nnnnnn000000,.0,.000,.000,.000,.0,.0,.00001:0:20.,.000,.000,.0000000,0@W:681:,,,,,,,,,,,,;
+
+2024-11-08 09:29:12,408 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:12,620 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:29:12,621 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:13,066 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:13,090 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;\n', with message: ,0@SW:59:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:13,132 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 000,.0,.0000,.000,.00000@W:52::a,a,a,,,,,.000,.000,.,.000,.00000000000001@2967100,.000,.000,.0000000,.;
+
+2024-11-08 09:29:13,284 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,0,.000,.00000,0.000,.;\n', with message: 0,0.0,0.00,0.000.0,.000,.00000000000001@SW2:958:200,0,.000,.00000,0.000,.;
+
+2024-11-08 09:29:13,338 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: @W:52::a,a,nn,0000,.000,.000,.000,.00000000000001@W:9881:.000,.00000,.000.0000@29871:,,,,,,,,,,,,;
+
+2024-11-08 09:29:13,432 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 2.000,0,.000,.000.0000@W:50::,.000,.000,,.000,.000,,00,.000,.0000,.0,.00000@29920nnnnnn000,.000,.000,.000,.000,.0,.0,.000001@S293:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:13,538 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:13,587 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:13,638 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:13,689 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:13,790 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 20,0,.000,.00000,.00000@W65:10000000011110@W29200nnnnnn,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:13,847 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 000000,.000.00000@W:61::,.000,.000,,.000,.000,,00,.000,.0000,.000,.00000@W:64::a,a,a,,,,,.0000,0,.0,.0,.0,;
+
+2024-11-08 09:29:13,849 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:14,114 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '00000,.000,.000,.,.000,.0,,,,,,,,,,,.000,.000,;\n', with message: ,.00.000000@W9::00000,.000,.000,.,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:14,457 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: .00.000,.00000@W:65::a,a,a,,,,,0,.000,.000,.,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:14,559 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '20.000,.000,.00000,.00000\r@29081400,.000,.0000,.000,.0000,.000,.0000,.000,.00000\r@29070nnnnnn00,00,.000,.000,.000,.000,.0,.000000001\r@SW', with message: :7:20.000,.000,.00000,.00000@29081400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@29070nnnnnn00,00,.000,.000,.000,.000,.0,.000000001@SW:76:2.000,.000,00,.0000000,.;
+
+2024-11-08 09:29:14,662 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 91400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@29190nnnnnn00,,.000,.000,.000,.000,.0,.0,0000001@S291:1200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:14,925 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:15,043 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 2953390,3.42.2@SW:73::.0000000,.00001021020001000000,,.000;
+
+2024-11-08 09:29:15,052 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00,.000,.00000,.00000S29591400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@S295661,,,,,,,;
+
+2024-11-08 09:29:15,088 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:15,139 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:15,186 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '100000001,,,;\n', with message: .0,;@SW:78:100000001,,,;
+
+2024-11-08 09:29:15,292 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: @29761:.000,.00.0,.00000,0000,.;
+
+2024-11-08 09:29:15,347 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:15,593 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:15,703 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:15,847 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:15,913 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:15,967 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:16,037 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: ,0,.000,.00000,0000000@W:83::.000,.000,.000,.000,.000,,,22,22,.3@S2956385,3.23.9@S283::.0000.000,.00001021020001000000,,.000;
+
+2024-11-08 09:29:16,131 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,0000,.000,.0000000,.;\n', with message: .000,.00@SW:83:200,0000,.000,.0000000,.;
+
+2024-11-08 09:29:16,241 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:16,294 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,0,.000,.00000@S289:200,.0,.,.000,.0000000,.;
+
+2024-11-08 09:29:16,397 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:16,410 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:16,510 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '2000,.000,.000,.0000000,.;\r@W', with message: :9:2000,.000,.000,.0000000,.;@W:90:0n,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:16,595 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.0000000,0000000\r@W', with message: ,,,,,,,,,110@:94:200,.000,.0000000,0000000@W:9070nnnnnn000000,.000,.000,.000,.00000000000001@W:99::,.000,.00000,.000,.0000,.000,.0000,0,.000,,,,;
+
+2024-11-08 09:29:16,646 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:16,937 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:17,040 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .00000@S29581:.000,.000,.00000,.00000S29590nnnnnn00000.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:17,045 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 299367,3.42.0@SW:94::.0000.00000,,,,,,,,,,,,,,,,,,.0100,.0;
+
+2024-11-08 09:29:17,147 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0nnnnna,,,,,.000,0,.000,.000,.00000000000001@29681:,,,,,,,,,,,,;
+
+2024-11-08 09:29:17,445 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 9931:.000,.000,.00000,.00000@29910nnnnnn000000,.000,.000,.000,.00000000.0,.0,;
+
+2024-11-08 09:29:17,547 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.000,000,.000,.00.00,.000,,,,@SW2101', with message: 000000000000001@W2100::,.000,.000,,.000,.000,000,.000,.00.00,.000,,,,@SW2101:200,.00.000,.00000,.00000@2104::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:17,618 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000000,.000,.0000,.000,.0000,0,.000,,,,;\n', with message: 0,0.00000000000001@2101::,.000,.000000,.000,.0000,.000,.0000,0,.000,,,,;
+
+2024-11-08 09:29:17,631 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,.0.000,.00000,.00000@W2102:300,.000,.000,.000,.000,.0,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:17,802 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.00000,.00000,0000000\r@2109', with message: 00000001@2105:10000000011110@2107:200,.00000,.00000,0000000@2109::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:18,065 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '0570nnnnnn000000,.000,.000,.,.000,.0,.0,.0,.0,;\n', with message: :059361,4.42.2S2104640000,.000,.0,,,,,,,,,,,,00,.0@:0570nnnnnn000000,.000,.000,.,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:18,166 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,00,.000,.0000.000.\rS2105', with message: ,0,.000.0@SW:0671:.000,00,.000,.0000.000.S2105::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:18,317 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: 000.00000@2101::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:18,433 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.00.0,.000,,.000,.000,,.000,000,,.000,.000,,,,;\n', with message: 0000000000001@S2102::,.00.0,.000,,.000,.000,,.000,000,,.000,.000,,,,;
+
+2024-11-08 09:29:18,534 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '0031400,.000,.0000,.000,.0000,.000,.0000,.000,.0,,,,;\n', with message: 11:a,nnnn000000,.000,.000,.000,.00000000000001@SW:0031400,.000,.0000,.000,.0000,.000,.0000,.000,.0,,,,;
+
+2024-11-08 09:29:18,577 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: 0,.000,.000,.000,.00000000000001@SW:0031:,,,,,,,,,,,,;
+
+2024-11-08 09:29:18,650 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.,.00000,0000,.;\n', with message: 0101:.000,.000,.000,.000,.0000000000000000,.000,.00@W114:200,.000,.,.00000,0000,.;
+
+2024-11-08 09:29:19,051 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0000,.00000000000001@S2:113::,.000,.000,,.000,00,.0000,.000,.0000,.000,.00000@S2113::.000,.000,.000,.000,.000,,,22-.20.2;
+
+2024-11-08 09:29:19,155 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.0000.000,.000,00.0.000,.00000\r@S2114', with message: 0000001@S2113::,.000,.000,,.000,.0000.000,.000,00.0.000,.00000@S2114:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:19,171 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:19,216 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:19,287 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0.0000,.000,.00000@2116:200,.00000,.00000,0000000@2117::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:19,344 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0,.00000@W:0800nnnnnn000000,.000,.000,.000,.00000000,.0,;
+
+2024-11-08 09:29:19,368 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,000,.000,,.000,.000,,.000000,.0000,.000,.00000@2116:200,.00000,.00000,000,.;
+
+2024-11-08 09:29:19,394 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:19,496 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.0000000000\r@2118', with message: W:0971400,.000,.0000,000,.0000,.000,.0000,.000,.00000@2116:200,.000,.000,.0000000000@2118::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:19,553 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.000.0000\r@W', with message: 000000011110@W:001:200,.000,.000,.000.0000@W:0070nnnnnn000000,.000,.000,.000,.00000000000001@SW:0021400,.000,.0000,.000,.0000,.000,.0000,.0.000,,,,;
+
+2024-11-08 09:29:19,723 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: an000000,.000,.000,.000,.00000000000001@S2129:100000000111100,.0,.000,.000000,.;
+
+2024-11-08 09:29:19,773 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.00000,.00000,0000,.;\n', with message: :0251400,.00,.0000,.000,.0000,.000,.0000,.000,.00000@2126:200,.00000,.00000,0000,.;
+
+2024-11-08 09:29:19,811 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:19,874 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,.000,.0000,.000,.00000@W21261:.000,.000,.00000,0000000;
+
+2024-11-08 09:29:19,976 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:20,010 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: nna,,,,,.000,.,.000,.000,.00000000000001@SW:0541:,,,,,,,,,,,,;
+
+2024-11-08 09:29:20,074 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:20,223 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.0000000000\r@2121', with message: :0681400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@SW2127:200,.000,.000,.0000000000@2121::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:20,336 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:20,481 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 921:.000,.000,.00000,.00000@2126::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:20,628 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,.00000,00000\rS2131', with message: ,0,.000,.0000,.000,.0000,.000,.00000S:0031:.000,.000,.00000,00000S2131::a,a,a,,,,,.000,.000,.000,.000,.000000000001@S:0111:,,,,,,,,,,,,;
+
+2024-11-08 09:29:20,684 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:29:20,740 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:20,898 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.00,.0,.0000.00,.;\n', with message: ,,.000,.000,,.000,.0,.0000,.000,.00000@W:0311:.000,.00,.0,.0000.00,.;
+
+2024-11-08 09:29:21,100 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.000,,.000,.000,,.0,.000,.00000\r@W', with message: ,0000,.000,.000,.000,.00000000000001@S2138::,.000,.000,,.000,.000,,.000,.000,,.0,.000,.00000@W:05061,,,,,,,;
+
+2024-11-08 09:29:21,172 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,0000000001\r@S2133', with message: .0.,.00000,.00000S2133::a,a,a,,,,,.000,.000,.000,.000,.0,0000000001@S2133:10000000011110@2135:200,.00000,.00000,@S21365:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:21,213 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '0751200,.000,0,.00000,0000,.;\n', with message: :081400,.000,.0000,.000,.00.000,.000,,.000,.000,,,00@W:0751200,.000,0,.00000,0000,.;
+
+2024-11-08 09:29:21,264 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:21,468 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: @2135:200,.000,.,.00000,.00000;
+
+2024-11-08 09:29:21,555 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,0,.00000,000000\r@W', with message: 000@W:000:200,.000,0,.00000,000000@W:0020nnnnnn000000,.000,.000,.000,.000000000000,;
+
+2024-11-08 09:29:21,568 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:21,613 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,nnnn000000,.000,.000,.000,.00000000000001\r@S2149', with message: 9::a,nnnn000000,.000,.000,.000,.00000000000001@S2149::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:21,721 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: nnnnn,,,,00,.000,.000,.000,.00000000000001@SW:0221400,.000,.0000,.000,00,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:21,778 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:21,932 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.0,00,.000,.0000000,.;\n', with message: ,.000,.0000,.000,.0000,.000,.0000,.000,.00000@SW:04:200,.0,00,.000,.0000000,.;
+
+2024-11-08 09:29:22,038 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:22,073 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0,.000,.000,.000,.000,,,22,22,.3@S:051383,3.02.7S2145::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:22,091 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00,,001021020001000000,100,.0@S2147:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:22,234 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,0000,.000.000000\r@2141', with message: @S2146:300,.000,.000,.000,.00000000000000000000,.000,.00@S2148:200,.000,0000,.000.000000@2141::a,a,a,,,,,.00000,.000,.000,.00000000000001@S2141::,.0000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:22,381 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: nnn000000,.000,.000,.000,.00000000000001@SW:081:,,,,,,,,,,,,;
+
+2024-11-08 09:29:22,481 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.0000000,.;S146', with message: W:0921400,.,.000,,.000,.000,00,.000,.0000,.0,.000,,,0@S2143:200,.000,.000,.0000000,.;S146::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:22,494 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.0.000,0000,000,.;\n', with message: ,011110@W:0941:.000,.0.000,0000,000,.;
+
+2024-11-08 09:29:22,541 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;\n', with message: 70nnnn000000,.000,.000,.000,.00000000000001@SW2152::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:22,646 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:22,857 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.0000.000,.;\n', with message: 2153:1400,.000,.0000,.000,.0000,.000,.0000,.00,.00000@S2154:200,.000,.000,.0000.000,.;
+
+2024-11-08 09:29:22,936 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 41200,0,.000,.00000,0000000@W:0465nnnnnn00,,,01,,,,,,,;
+
+2024-11-08 09:29:23,001 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.,.0000,.000,.0000,.000,.00000\r@SW', with message: 2104::,.000,.000,,.000,.,.0000,.000,.0000,.000,.00000@SW:0461:.000,.000,.00000,.00000S158::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:23,008 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:23,074 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,.000,.000,.000,,,22,22,.3\r@SW', with message: 154::.000,.000,.000,.000,.000,,,22,22,.3@SW:052386,3.03.6@S2155:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:23,084 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:23,117 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.00000,.00000,.000,.;\n', with message: 2159:10000000011110@W2150:200,.00000,.00000,.000,.;
+
+2024-11-08 09:29:23,161 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '0651400,.000,.0000,.000,.0,,.000,.000,,.000,.000,,,,;\n', with message: :nnnnnn000000,.000,.000,.000,.00000000000001@SW:0651400,.000,.0000,.000,.0,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:23,206 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: .000,.0000000000000000,.000,.00@W:159::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:23,219 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.0.000,.0000.000,.;\n', with message: ,000011110@:0781:.000,.0.000,.0000.000,.;
+
+2024-11-08 09:29:23,268 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:23,465 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '0871400,.0,.00000,.000,.0000,.000,.0000,.000,.00000\r@W', with message: 000000000,.00000@W:0820nnnnnn000000,.000,.000,.000,.00000000000001@SW:0871400,.0,.00000,.000,.0000,.000,.0000,.000,.00000@W:0801:.000,.00000,.0000000000@2159::nnnnnn000000,.000,.000,.000,.00000000000001@S2159:1000000011110@W:0911:.000,.00000,.0000000000@2154::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:23,513 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.00000,.0000000000\rn,,,.0.000,.000,.000,.0000000000001\r@SW2601', with message: 0.000,.0000,.000,.0000,.000,.0000,.000,.00000@W:0911:.000,.00000,.0000000000n,,,.0.000,.000,.000,.0000000000001@SW2601:,,,,,,,,,,,,;
+
+2024-11-08 09:29:23,567 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: 000000,.00000@2164::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:23,676 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 40,.000,.0000000,.000,,.000,.00,0,.000,.00000@2166:200,.000,.,.00000,.000,.;
+
+2024-11-08 09:29:23,727 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:23,778 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.0.00000,000,.;\n', with message: a,nnn000000,.000,.000,.000,.00000000000001@SW:0241400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@2166:200,.000,.0.00000,000,.;
+
+2024-11-08 09:29:24,022 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:24,066 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:24,093 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.0000000,.0000,,2,,,,,,,,,,,.0100,.0\r@SW', with message: .000,.000,.00,,.00,.000,,.000,.000,,000@S2167::.0000000,.0000,,2,,,,,,,,,,,.0100,.0@SW:0581:.000,.,.000,.0000000,.;
+
+2024-11-08 09:29:24,393 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00000001@SW:0811400,.000,.0000,.000,.000000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:24,437 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: a,a,a,,,,,.00.000,.000,.000,.00000000000001@S:0931:,,,,,,,,,,,,;
+
+2024-11-08 09:29:24,537 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.,.000,.0000,.000,.0000,.000,.00000\r@2168', with message: S216980nnnnnn000000,.000,.000,.000,.00000000000001@S2167::,.000,.000,,.,.000,.0000,.000,.0000,.000,.00000@2168:200,.000,0,.00000,0000000@2171::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:24,549 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:24,601 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:24,713 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.000,,.000,.000,.000,.000,,000\rS', with message: 2177::,.000,.000,,.000,.000,,.000,.000,.000,.000,,000S:0181:.000.00,.00000,000000@SW2179:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:24,814 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 00W:77::a,a,a,,,,,.000,.000,.0,.000,.00000000000001@SW:0281400,.000,.0000,.000,.0000,.000,.0000,.000,.00000S2179:200,.000,.0.00000,000000S2179::.0000.000,.000012100000;
+
+2024-11-08 09:29:24,910 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.000,,.000,.000000,.000,.00000\r@SW', with message: 0000000000001@S2178::,.000,.000,,.000,.000,,.000,.000000,.000,.00000@SW:0321:.000,.000,.000000000,.;
+
+2024-11-08 09:29:25,013 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 20451:.000,.000,.00000,.00000S2178::a,a,a,,,,.000,.000,.000,.000,.0,.0,.000001@S2178::,.000,.000,00,.000,.0000,.000,.0000,.000,.00000@S2179:200,.,.000,.00000,.000,.;
+
+2024-11-08 09:29:25,117 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00,.0000000,.000,,.000,.000000,.000,.00000@SW:05661,,,,,,;
+
+2024-11-08 09:29:25,157 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\r@SW', with message: 00,.000000,.00000,.00000S173::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;@SW:0611:,00000011110
+
+2024-11-08 09:29:25,257 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '300,.000,.000000,.000,.000000000000000,.000,.00\rS2173', with message: 00000@S219:200,.00,.000,.0000000,.;@S2170:300,.000,.000000,.000,.000000000000000,.000,.00S2173::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:25,320 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: :09::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,00@W:170:1:.000,.00000,.0000.000,.;
+
+2024-11-08 09:29:25,363 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: 00,.00000000000001@SW:0831:,,,,,,,,,,,,;
+
+2024-11-08 09:29:25,420 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.000,,.0,.000,.000,.000,.00000\r@2170', with message: 09::,.000,.000,,.000,.000,,.0,.000,.000,.000,.00000@2170:200,.00.000,.00000,0000,.;
+
+2024-11-08 09:29:25,471 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.0,00,.000000,.;\n', with message: 7930nnnnnn0000000.000,.000,.000,.00000000000001@S2174:10000000011110S275:200,.000,.0,00,.000000,.;
+
+2024-11-08 09:29:25,573 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,1110\r@SW', with message: :041:,,,,,,,,1110@SW:00:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:25,678 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '000000011110\r@W2186', with message: :0151:000000011110@W2186:20,00,.000,.00000,.00,.;
+
+2024-11-08 09:29:26,151 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:26,255 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,0,.000,.000,.000,.0000000000001\r@SW', with message: 0.00.000,.0000000000000000,.000,.00S2182::a,a,a,,,,,0,.000,.000,.000,.0000000000001@SW:0701400,.000,.0000,.000000,,.000,.000,,.000,00000,,,,;
+
+2024-11-08 09:29:26,668 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: a,a,,,,,.000,.000,.000,.000,0000000000001@S2195:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:26,722 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:26,767 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .000,,.000000,.0000,.000,.0000,.000,.00000@W:0250nnnnnn00000,.000,.000,.000,.000000000,.0,;
+
+2024-11-08 09:29:26,872 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '03470000,.00000,,,,,,,,,,.0\rS', with message: ,;@SW19301:.000,.000,.00000,.00000@S:03470000,.00000,,,,,,,,,,.0S:0361400,.000,.0000,.000,.0000,.000,.0000,.000,.00000S2194::a,a,a,,00,.000,.000,.000,.000,.0,.00000001@S2195:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:26,979 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:27,061 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,0,.000,.000,.000,.00000000000001\r@S2190', with message: ,,,,1110S2190::a,a,a,,,,,0,.000,.000,.000,.00000000000001@S2190:200,.000,.000,.0000000,.;S2193::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:27,105 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 000000000000001@SW:05::.000,.000,.000,.000,.000,,,22,22,.3@S210511:.000,.000,.00000,.00000@W:051392,3.02.0S:05040000,0000,.0,,,,,,,,,,,,1000000,,.000;
+
+2024-11-08 09:29:27,166 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:27,932 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '000000011110\r@W', with message: 09:1:000000011110@W:100::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:28,008 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,,,60000000\rS2106', with message: 0000,.0000,.000,.0000,.000,.00000@S2105::a,a,a,,,,,,,60000000S2106::a,a,a,,,,,.000,.00.000,.000,.00000000000001W:4::.0,.000,.000,.00,.00,.;
+
+2024-11-08 09:29:28,094 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.5-84,71;\n', with message: .00001@SW:153:.5-84,71;
+
+2024-11-08 09:29:28,671 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0000000001@2115:200,.000,0,.00000,.000,.;
+
+2024-11-08 09:29:28,722 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '00,.00000,.00000,.00000;\n', with message: ,a,,,,,.000,.000,.000,.000,.0,0000000001@W:1211:00,.00000,.00000,.00000;
+
+2024-11-08 09:29:28,748 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:29:28,805 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.0,.000,.00,.0000000000\r@W', with message: 0000,.000,.000,.000,.0,,,,,,,,,,,00,.000,.00@W:1221:.0,.000,.00,.0000000000@W:1231400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@W:1210nnnnnn000000,.000,.,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:28,875 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.0.000,.0000000,.;\n', with message: @W:1341:.000,.0.000,.0000000,.;
+
+2024-11-08 09:29:29,105 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '1541400,.000,.0000,.000,.0000,.000,.0000,.000,.00000\r@S2118', with message: S2116:200,.000,.0.00000,.00000@W:1541400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@S2118::.1-88,83@S2118::.0000.000,.00001021020001000000,,.000;
+
+2024-11-08 09:29:29,248 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:29,495 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 000,.0,.000,.000,.00000000000001@2117:200,.00000,.00000,0000.;
+
+2024-11-08 09:29:29,787 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: ,,,,,.0,.000,.00@W:126::a,nna,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:29,842 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,00,.000000,,00,.000,.0000,.000,.00000\r@2121', with message: S2128::,.000,00,.000000,,00,.000,.0000,.000,.00000@2121::a,a,a,,,,,.000,.000,.000,.0000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:29,995 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .0000000000001@S212405nnnnnn0000001,,,,,,,;
+
+2024-11-08 09:29:30,284 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:30,393 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,.00000,.00000\rS2122', with message: ,,000,.000,.000,.000,.00000000000001S212121400,.000,.,,.000,.000,,.000,.000,,.00.0000,.00000@SW:1891:.000,.000,.00000,.00000S2122::a,a,a,,,,,.000,.000,.000,.0000,.0,.0,000001@2124:10000000011110@2126:200,.,..0.00.0000000,.;
+
+2024-11-08 09:29:31,064 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:31,118 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:31,546 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:31,753 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:32,085 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.00000,.000.00000\rS42', with message: ,,,,011110@W:1571:.000,.00000,.000.00000S42::nnnnnn000000,.000,.000,000,.00000000000001@:1501400,.000,.0000000,.0,.0000,.000,.0000,.000,.0000,0S2145:200,.000,.0,.00000,0000,.;
+
+2024-11-08 09:29:32,117 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 000,.000,.02-2,.3@W:147::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,@SW:154367,3.22.5@S2148::.0000.000,.00001021,,,,,,,,,,.0100,.0@SW:1511:,,,,,,,,,,,,;
+
+2024-11-08 09:29:32,320 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:32,703 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:32,726 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,.000,.000,.000,0000000000001@S21161:,,,,,,,,,,,,;
+
+2024-11-08 09:29:32,860 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:32,931 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: .,.000,.00000,.00000@2159::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:33,099 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '158200,.000,.000,.000,.000,.000-.2-.202;\n', with message: :1571400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@W:158200,.000,.000,.000,.000,.000-.2-.202;
+
+2024-11-08 09:29:33,123 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,.00000,.00,.;\n', with message: ,00@SW:151:.000,.000,.00000,.00,.;
+
+2024-11-08 09:29:33,146 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0000000000001@SW2:1671,,,,,,,,,,10@2151::60000,,;
+
+2024-11-08 09:29:33,195 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '1691400000,.000,,.000,.000,,.000,.000,0.000,.00000\n', with message: ,.000,000000,.00000@W:1630nnnnnn000000,.000,.000,.000,.00000000000001@SW:1691400000,.000,,.000,.000,,.000,.000,0.000,.00000
+
+2024-11-08 09:29:33,243 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: .000,0000,.00000@2150::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:33,308 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;\n', with message: ,.00000000000001@S2156::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:33,329 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.00000,.000.00,.;\n', with message: 0,.000,.000,.000,.000,.0,000000000000,.000,.00@:1801:.000,.00000,.000.00,.;
+
+2024-11-08 09:29:33,602 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.0,00000,0000000\rS2166', with message: .000,.00.00000000000001@S2161:10000000011110S2165:200,.000,.0,00000,0000000S2166::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:33,632 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:33,708 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.,0,,.000,.000,,.000,.000,,,,;\n', with message: 01@SW2166::,.000,.000,,.000,.,0,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:33,890 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:33,956 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.0,.0000,.000,.0000,.000,.0000,.000,.00000\rS2161', with message: 217::,.000,.0,.0000,.000,.0000,.000,.0000,.000,.00000S2161:200,.000,.0.00000,0.00000S2162::a,a,n000000,.000,.000,.000,.00000000000001@SW:1451:,,,,,,,,,,,,;
+
+2024-11-08 09:29:34,020 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:34,222 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:34,265 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:34,331 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 63:0,00,00.,000.0.,000.,00.,00,0@S17100.00.,0.,00,000000,0,.,000.0
+
+2024-11-08 09:29:34,530 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:34,605 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:34,631 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:34,739 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:34,771 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2024-11-08 09:29:34,807 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:34,883 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '0,000.,00.00,00,000,0.,000,0;@S2743.,0.,00,0.,000,0,,0,000,000;@', with message: an0,0,000000,0000,0,..,S:78:0,000.,00.00,00,000,0.,000,0;@S2743.,0.,00,0.,000,0,,0,000,000;@:75:0,0000,1100;@:75.,0,.,00000,.00.S:760nan,,0.,0.,00,0000,0,0001
+
+2024-11-08 09:29:34,885 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:34,917 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:34,942 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:35,050 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '4.,0,00.0.,00,00000000,00,\n', with message: ,0.00,000S:70aan,,0.00000.0000.0.00@21:4.,0,00.0.,00,00000000,00,
+
+2024-11-08 09:29:35,129 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:35,204 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:35,304 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000.,..00;S14a,n0,0,,,0.,0.,0000\n', with message: 94.00,,00000,0.,00,00000.0,@:5:.000.,..00;S14a,n0,0,,,0.,0.,0000
+
+2024-11-08 09:29:35,312 [ERROR] [WIFI] Error sending heartbeat: [Errno 32] Broken pipe
+2024-11-08 09:29:35,313 [INFO] [WIFI] Connecting to WiFi server...
+2024-11-08 09:29:35,438 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:35,592 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:35,615 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: 00,.00000000000001@SW:1001:,,,,,,,,,,,,;
+
+2024-11-08 09:29:35,744 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0011110@2181:200,.000,.,.00000,0000,.;
+
+2024-11-08 09:29:35,819 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:35,855 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:35,976 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.00000,.00000,.00000\rS2183', with message: 2188:10000000011110@2181:200,.00000,.00000,.00000S2183::a,annn000000,.000,.0,.000,.0000000000000001@S2183::,.000,0,0,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:36,081 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0,.0,0000001@S21591400,.000,.0000,.00,.0000,.000,.0,,.000,.000,,,,;
+
+2024-11-08 09:29:36,102 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:36,137 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.1,3.82.1\r@SW', with message: 2189::.1,3.82.1@SW:1564000000000,.0000102102000100,,.0100,.0@S2180:1000,,,,,,,,,,;
+
+2024-11-08 09:29:36,363 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:36,692 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .000,.000,.0,.0,.0,0001@SW:1191400,.000,.0,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:36,812 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:29:37,078 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'n,,,,,,60000000\r@2190', with message: @2198:200,.000,.,.00000,,;@S:n,,,,,,60000000@2190::a,a,a,,,,,.000,.000,0,.000,.00000000000001@W:1571:,,,,,00011110@W:154:200,.000,000,.000.00,.;
+
+2024-11-08 09:29:37,103 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.00000,.0000,.000,.0000,.000,.0000000,.000,,,,;\n', with message: 0nnnnnn000000,.000,.000,.000,.00000000000001@SW2195::,.00000,.0000,.000,.0000,.000,.0000000,.000,,,,;
+
+2024-11-08 09:29:37,156 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000.00,.00,,,,,,0,,,,,,,,,,.0100,.0\r@SW', with message: 2199::.000.00,.00,,,,,,0,,,,,,,,,,.0100,.0@SW:1631200,.000,.000,.000.00000S191::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;@S2191:1000,,,,,,,,,;
+
+2024-11-08 09:29:37,242 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '2000,.0,00,.00000,0000000;\n', with message: .00000@W:190:2000,.0,00,.00000,0000000;
+
+2024-11-08 09:29:37,313 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: @2196::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:37,370 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',00,,,,,,,,0\r@SW', with message: @W:831:,00,,,,,,,,0@SW:1851:.00,.000,.000,.000,.0000000000000000,.000,0,;
+
+2024-11-08 09:29:37,464 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,;\n', with message: .00001@SW:1951:,,,,,,,,,,,;
+
+2024-11-08 09:29:37,546 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:37,672 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: 00000000000001@SW:2191:,,,,,,,,,,,,;
+
+2024-11-08 09:29:37,768 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:37,924 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0.0,.0,;\n', with message: @2107::a,a,a,,,,,.000,.000,.000,.000,.0,.0.0,.0,;
+
+2024-11-08 09:29:38,142 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.000,,.000,.000,,00,.000,.00000\r@SW', with message: 108::,.000,.000,,.000,.000,,.000,.000,,00,.000,.00000@SW:254200,.000,.000,.000,.000,.000-.2-.202;
+
+2024-11-08 09:29:38,176 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.0000000,.00001021020001000,,.0100,.0\rS', with message: ,4.02.0@S2100::.0000000,.00001021020001000,,.0100,.0S:2631:.000,.000,0,.0000.00000S210630nnnnnn000000,.000,.000,.000,.000000,.0,.0,;
+
+2024-11-08 09:29:38,187 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:38,417 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:38,539 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\r@W', with message: .0,.0,.000001@S:295:10000000011110@W:2901:.000,.00,.00000,0000000@2109::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:38,568 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.0000,.00000,0000,.;\n', with message: 00,000000,.000,,.000000,.0000,.000,.00000@W:2001:.000,.0000,.00000,0000,.;
+
+2024-11-08 09:29:38,641 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: 00000,.0@2119::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:38,691 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.00000,.0000000000\r@2114', with message: .000,.000,,.000,.000,,.000,.000,,.000,00,.00000@W:2121:.000,.00000,.0000000000@2114::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:38,747 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,\n', with message: 0,.000,0,0000,.00000@2119::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,
+
+2024-11-08 09:29:38,823 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:38,904 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.0000.00000,,,,,,,,,,.0\r@W', with message: ,.000,.000,,000@SW2111::.0000.00000,,,,,,,,,,.0@W:2321:.000.00000@SW:2371:0,.000,00,.000,.000,.0000000000000000,.000,.00@W:2300nnnnnn000000,.000,.000,.0,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:38,984 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:39,039 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,000011110\r@2119', with message: 000,.000000,.00000000000001@SW:2461:,,,,000011110@2119:200,.000,00,.00000,000000@SW2119::a,nnnn0000001,,,,,,,;
+
+2024-11-08 09:29:39,166 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 1140000,.00000,,,,,,,,,,,,,,,,,,.0100,.0@S2110:200,.000,.000,.000000000S2111::a,a,a,000000,.000,.000,.000,.0000000000.0,;
+
+2024-11-08 09:29:39,391 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 000@W:211::a,a,a,,,,.000,.000,.000,.00000000000001@SW:2851400,.000000,,.000,.0,.0000,.000,.0000,.000,.00000@W:214:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:39,621 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 000,.0000,.000,.0000,.000,.0000,.000,.00000@2126:200,.0000,.00000,0000000@2127::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:39,656 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,,1110@2121:200,.000.000,.0000.000,.;
+
+2024-11-08 09:29:39,722 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.000,0000000\r@2127', with message: 60nnnnnn000000,.000,.000,.000,.00000000000001@SW:2121400,0.000,.0000,.000,.0000,.000,.0000,.000,.00000@2126:200,.000,.000,.000,0000000@2127::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:39,758 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,,,,,,0011110@2121:200,.0000,.000,.000.000,0.0;
+
+2024-11-08 09:29:39,782 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0001@SW:2221400,.000,.0000,.000,.0000,.000,.00,.000,.000,,,,;
+
+2024-11-08 09:29:39,932 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.0,.00\r@2126', with message: 3:1400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@2125:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.0,.00@2126:200,.000,.000,.000000000@2128::a,a,a,,,,,.000,.000,.0000,0.0,.00000000000001@SW2128:10000000011110
+
+2024-11-08 09:29:40,018 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:40,032 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000,,,,,,,,,;\n', with message: 0.000,.000,.000,.000,.0,.0,.000001@SW:24:10000,,,,,,,,,;
+
+2024-11-08 09:29:40,088 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 0,,,80000000@:26100,0,.00000,.000.00000@2123::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:40,118 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .000,.0,.0000,.000,.0000,.000,.0000,.000,.00000@2127:200,.00000,.00000,.000,.;
+
+2024-11-08 09:29:40,191 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000000,.00001021020001000000,,.00.0\r@W2681', with message: 2120::.000000,.00001021020001000000,,.00.0@W2681:.000,.000000000,0000000@W:23::a,nnn00,,.000,.00000,.000,0,.0,.0,.0,.0,;
+
+2024-11-08 09:29:40,337 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.,.000,.0000000000\r@W', with message: 0,.0,,.00,.000,,.000,.000,,.000.,.00000@W:1201:.000,.,.000,.0000000000@W:2700nnnnnn00,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:40,399 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: @W:2810:a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:40,423 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,0,.000,.0000.000,.;\n', with message: 000000,.0000,.000.0000,.000,.0000,.000,.00000@S21831:.000,.000,.000,.000,.000000000000000,.000,.00@W212821:.000,0,.000,.0000.000,.;
+
+2024-11-08 09:29:40,497 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,00,.000,.0000,000,.0000,.000,00,,,,;\n', with message: ,0,.00000000000001@S2124::,.000,.000,00,.000,.0000,000,.0000,.000,00,,,,;
+
+2024-11-08 09:29:40,576 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:40,675 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,0,.00000,.000,.;\n', with message: 9:10000000011110@2133:200,.000,0,.00000,.000,.;
+
+2024-11-08 09:29:40,742 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.00,.000,,.000,.000,,.000,.000,,.000,.0000000\r@2138', with message: 2135::,.00,.000,,.000,.000,,.000,.000,,.000,.0000000@2138:200,.00000,.00000,0000000@SW:29::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:40,911 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: .00000@W:2310nnnnnn00000,.000,.000,.000,.00000000000001@S2135::,.000,.000,,.000,.000,,.000,.00,,.000,.000,,,,;
+
+2024-11-08 09:29:40,949 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,0,.0.000,.0000000000\r@2130', with message: 00,.0,.000,.000,.000,.0,,,,,,,,,,,.00,.00.00@W:139:200,0,.0.000,.0000000000@2130::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:41,004 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.0000,.000.0000\r@2135', with message: 000000011110@W:2421:.000,.0000,.000.0000@2135::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:41,038 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:41,060 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,\n', with message: ,@SW:2521:,,,,,,,,,,,,
+
+2024-11-08 09:29:41,164 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: a,a,,,,,0,,80000000@2134:200,.0000,.000,.000.00000@2135::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;@SW:2551400,000,.0000,.000,00,,.000,00000000,.000,.00000@2139:200,.000,.000,.000.00000@W:2600nnnnnn,,,,,.000,.000,.000,.000,00000,.0,.0,;
+
+2024-11-08 09:29:41,170 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '0.000,.00000,,,,,,,,,,,,,,,,,,.0100,.0\r@SW', with message: 2132::0.000,.00000,,,,,,,,,,,,,,,,,,.0100,.0@SW:132:1000,,,,,,,,,,;
+
+2024-11-08 09:29:41,193 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:41,296 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:41,346 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.00.0000,.000,.0000,.000,.0000,.000,.00000\rS2130', with message: 000000000000001@S2136::,.000,.00.0000,.000,.0000,.000,.0000,.000,.00000S2130:200,.000,.0.00000,.000,.;
+
+2024-11-08 09:29:41,367 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:41,474 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.000,,.000,.,.0,.000,.0000000\r@W130', with message: 00,.0,.000,.00000000.00001@S2138::,.000,.000,,.000,.000,,.000,.,.0,.000,.0000000@W130:200,.000,.,.00000,0000000@W:292::a,a,a,,,,,.000,.0,.,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:41,531 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '2950nnnnna,,,,,.000,.,.000,.000,.00000000000001\r@S2138', with message: S213941:.000,0,.000,.0000000000@W:2950nnnnna,,,,,.000,.,.000,.000,.00000000000001@S2138::,.000,.000,,.000,.000,,.000,.000,,.000,.0,.00000
+
+2024-11-08 09:29:41,635 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:41,752 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:41,836 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,00,.000,.000,.000,.000,.000\r@2145', with message: 0000011110@S2143::.000,00,.000,.000,.000,.000,.000@2145:200,.000,00,.00000,0000000@2148::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:41,881 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: 00000,.000,0.;@2143::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:41,915 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,,,,,,,10@2146:200,.000,0,.00000,.00,.;
+
+2024-11-08 09:29:41,917 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:41,984 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: nnnnn000000,.000,.000,.000,.00000000000001@S2143:10000,,,,,,,,,;
+
+2024-11-08 09:29:42,040 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.,.000,.00000,.00000\r@W', with message: W:26:200,.,.000,.00000,.00000@W:2430nnnnnn000000,.000,.000,.000,.00000000000001@S22491400,00,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:42,179 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.6,3.62.3\r@S21614', with message: ::.6,3.62.3@S21614:.0000000,.00001021020001000000,,.000;
+
+2024-11-08 09:29:42,211 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:42,359 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.000000000001\r@SW', with message: 149::a,a,a,,,,,.000,.000,.000,.000,.000000000001@SW:28214,0.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:42,414 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: @W146:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:42,458 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:42,501 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,000,.000,.00000000000001@S214541:,,,,,,,,,,,,;
+
+2024-11-08 09:29:42,600 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.00000,.00000,0000000\r@2154', with message: ,a,,,,,.000,.000,.0,.000,.00000000000001@SW:2041400,.000,.0000,.000,.0000,.000,.0000,.000,.00000@2152:200,.00000,.00000,0000000@2154::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:42,656 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '2110nnnnnn000000,.000,.000,.00.000,.0,.0,.0,.0,;\n', with message: 000000,,,,,0@2157:200,.000.000,.0000000000@W:2110nnnnnn000000,.000,.000,.00.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:42,777 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,.000,.000,,.000,.000,,.000,.000,,.000,.0,.00000@2153:200,.000,0,.00.0000.000,.;
+
+2024-11-08 09:29:42,828 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\rS', with message: 0000000001@SW2:22:10000000011110S:2221:.000,.0,.000,.000000,.;
+
+2024-11-08 09:29:42,867 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: :2391400,.00,0,,.000,.000,,.000,.000,,.000,.00000000@SW2152::000,.00000,,,,,2100000;
+
+2024-11-08 09:29:42,920 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,00011110\r@W', with message: 0,.000,.000000000001@SW:2331:,,,,,00011110@W:2301:.000,.0,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:43,013 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00000001@S2156:1000,,,,,,,,,,;
+
+2024-11-08 09:29:43,071 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: W158:100,.00000,.00000,.00000S2151::a,a,a,,,,,.000,.000,.00000,.00000000000001@SW:2551400,.000,.0000,.000,.0000,.0,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:43,138 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,011110\rS215521', with message: ,.,.000,.000,.00000000000001@SW:2581:,,,,,,,011110S215521:.000,.00000,.00000,.;
+
+2024-11-08 09:29:43,377 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: :200,.00000,.00000,0000S2156::a,a,a,,,,,.000,.000,.000,.0,.00000000000001@S2157:10000000011110S2159:200,.000,000,.000.00000S251::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.001@S2152::,.000,.000,,.000,.000,,.00.00000,,.000,.000,,,,;
+
+2024-11-08 09:29:43,477 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '300,.000,.000,.000,.000,.00000000000000,.000,.00\r@2159', with message: @S2157:10000000011110@S2157:300,.000,.000,.000,.000,.00000000000000,.000,.00@2159:200,.00000,.00000,0000000@2152::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:43,830 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0,.000000001@S2168:1000,,,,,,,,,;
+
+2024-11-08 09:29:43,886 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;\n', with message: 0000000000@W2360nnnnnn000000,.000,.000,.0,.000,.0,.0,.0,.0,@S2163::,.000,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:44,185 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.0000,.00000,,,,,,,,20001000000,,.000;\n', with message: .02.4@S2163::.0000,.00000,,,,,,,,20001000000,,.000;
+
+2024-11-08 09:29:44,440 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 71:0,.000,.0.00000,.00000S2166::a,a,a,,,,.000,.000,.000,.000,.0,.0,0000001@SW:2861400,.0,.000,,0,.000,.0000,.000,.0000,.000,.00000@SW:2821:.000,.000,.00000,.00000S268:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:44,529 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00,.0000,.0000000000@W:2970nnnnnn000,.000,.00000,.000,.000000,.0,.0,;
+
+2024-11-08 09:29:44,783 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,11110\r@W', with message: S:2231:,,,,,,,,11110@W:2220n,nnnn00000000,0,.000,.000,.00000000000001@2173:200,.000,0,.00000,.000,.;
+
+2024-11-08 09:29:44,853 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.,.000,.0000,.00.000,,.000,.000000,.000,.00000\r@SW', with message: 277::,.,.000,.0000,.00.000,,.000,.000000,.000,.00000@SW:2241:.000,.0,.000,.00,.00000@W2170:100000,,,,,,,;
+
+2024-11-08 09:29:44,877 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:29:44,993 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\r@2173', with message: .000,,.00.000,.00000@S22311:.000,.000,.0,.000,.00000@S21795300,.000,.000,.0,.000,.0000000000000000,.000,.00@2170:10000000011110@2173::a,a,a,,,,,.000,.000,.000,.000,.000000000001@2174:200,.00.000,.00000,00000,.;
+
+2024-11-08 09:29:45,185 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,.000,.0000000,.0\r@W', with message: 0@S2170:10000000011110@S2170:200,.000,.000,.0000000,.0@W:2602:.000,.0,0,.000,.000,.000,,,22,22.3@SW:265381,4.669;
+
+2024-11-08 09:29:45,273 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 110@S2171:200000,.000,.0000000,.;
+
+2024-11-08 09:29:45,420 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,0,.000,.00000,.00000\r@2175', with message: 2171:1000000011110@S2171:200,0,.000,.00000,.00000@2175::a,a,a,,,,,.000,.000,.000,0,.00000000000001@W:286:200,.000,.,.00000,0.000,.;
+
+2024-11-08 09:29:45,520 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '2991400,.0,.000,,.000,.000,,.000,.000,,.000,.000,000\r@SW', with message: ,.0000000000000000,.000,.00@W:2930nnnnnn000,.000,.000,.000,.000,.0,.0,000001@SW:2991400,.0,.000,,.000,.000,,.000,.000,,.000,.000,000@SW:2961:,,,0000011110@S2172:200,.000,.000,.0000000000@2176::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:45,593 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,,00011110@S2183:200,.,.000,.0,.0000000,.;
+
+2024-11-08 09:29:45,634 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0000000001\r@SW', with message: 2187::a,a,a,,,,,.000,.000,.000,.000,.0000000001@SW:1288:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:45,706 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\r@S2184', with message: 0000,.000,.000,.0,.0,.0,.0,;@SW:12131400,.000,.0,,.000,.000,,.000000,.0000,.000,.00000@S283:10000000011110@S2184:200,.000,.000,.0000000,.;
+
+2024-11-08 09:29:45,804 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ;@SW:2201400,0,.000,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:45,841 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.00,.000,.00000,.00000\r@W', with message: :2281:.00,.000,.00000,.00000@W:2260nnnnna,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:45,958 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0,.0,.0,;@S2189:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:46,017 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',00000011110\rS', with message: 0,.000,.0000,.000,.0000,.000,.00,.000,.000,,,,;@SW:2461:,00000011110S:2431:.000,.000,.0,.0000
+
+2024-11-08 09:29:46,118 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 0,,,00@S2186:10,,,,,,,,,,,;
+
+2024-11-08 09:29:46,173 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:46,213 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: 00,,,,,,.0100,.0@2185::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:46,216 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: 0000000,.0,,.000,.000,,.000,.000,,.000,00,.00000@SW:2611:,,,,,,,,,,,,;
+
+2024-11-08 09:29:46,539 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:46,746 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:46,852 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:46,962 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;\n', with message: @SW2:1237110000,,,,,,,,,0@2190:300,.000,.000,.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:46,994 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: @2193::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:47,060 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 9:a,a,a,,,,,.000,.000,.000,.000,0000000000001@S2199::,.000,.000,00,.000,.0000,.000,.0000,.000,.000,,;
+
+2024-11-08 09:29:47,126 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:47,194 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\r@2192', with message: .00000001@SW:26614.000,.0,.0000,.000,.0000,.000,.0000,.000,.00000@S2191:10000000011110@2192:200,.000,.000,.000.00000S21263200,.000,.000,.000,.000,.000-.2-.200;
+
+2024-11-08 09:29:47,282 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011110\rS', with message: 00,.0,.000000001@SW:2791400,.000,.00,.000,.0000000,.000,.0000,.000,.00000@S2191:10000000011110S:2781:.000,.00000,.0000000,.;
+
+2024-11-08 09:29:47,336 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:47,380 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:47,531 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '20000,.000,.0,000.00000\rS2', with message: .000,.0000,.000,.0000,.000,.0000,.000,.00000@S2193:10000000011110@S21935:20000,.000,.0,000.00000S2:2940nnn,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:47,743 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.0000,.000,.0000.00000\rS2108', with message: 104:10000000011110@S2104:200,.0000,.000,.0000.00000S2108::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:47,920 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.000,0,.000,.000,,.000000,.0000,.000,.00000\r@SW', with message: 5::,.000,.000,0,.000,.000,,.000000,.0000,.000,.00000@SW:3391:,,,,,,,,,,,,;
+
+2024-11-08 09:29:48,082 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,0000011110\r@SW2107', with message: W:345:,,,0000011110@SW2107:200,.000000,.00000,00000S2100::a,annn000000,.000,.000,.000,.00000000000001@2102:200,.000,.,.00000,00,.;
+
+2024-11-08 09:29:48,130 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: @W:306::,.00000,.0,,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:48,235 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .000,,.000,.000,,.0,.000,.0000,.000,.00000@S21074:100000000111,,;
+
+2024-11-08 09:29:48,450 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:48,505 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:48,557 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,,;@SW2109:10000000011110;
+
+2024-11-08 09:29:48,666 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,11110\r@SW', with message: .,.00000@SW:3101:,,,,,,,,11110@SW:3171:.000,.000,00,.0000000,.;
+
+2024-11-08 09:29:48,719 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:48,772 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000000,.0000000,.;\n', with message: 000,,,,,,,,@SW:3241:.000,.000000,.0000000,.;
+
+2024-11-08 09:29:48,877 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '100,,,,,,,1,,,;\n', with message: 0.000,,.0,.000,.00000@SW2:33:100,,,,,,,1,,,;
+
+2024-11-08 09:29:48,879 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:49,199 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 2113:200,.000,.,.00000,.00000@S2113::a,a,a,000,,80000000S2117::a,a,a,,,,,.0,.000,.000,.000,.00000000000001@W:3551:.000,.00000,.0000.00000S212::a,a,a,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:49,215 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 2114:200,.0000000,.0000000000S2115::.000,.000,.000,.000,.000,,,22,22,.3@S2115::.3-65,94;
+
+2024-11-08 09:29:49,250 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:49,306 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000.,.0000,.000,.0000,00,,.0000,.000,.00000\r@SW', with message: 213::,.000.,.0000,.000,.0000,00,,.0000,.000,.00000@SW:371:,,,,,,,,,,,,;
+
+2024-11-08 09:29:49,525 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.000,.,.0000,.000,.0000,.000,.0000,.000,.00000\r@SW', with message: 2115::,.000,.,.0000,.000,.0000,.000,.0000,.000,.00000@SW:3971:,,,,,,,,,,,,;
+
+2024-11-08 09:29:49,736 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '10000000011,,;\n', with message: ,.000,0,.00000000000001@S:3151400,.000,.000,.000,.0000,.000,.0000,.000,.00000@S2127:10000000011,,;
+
+2024-11-08 09:29:49,842 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '3271400,.0.000,,.000,.000,,00,.000,.0000,.000,.00000\r@SW', with message: :3210nnnnnn000000,.000,.000,.000,.00000000000001@SW:3271400,.0.000,,.000,.000,,00,.000,.0000,.000,.00000@SW:3241:,,,,,,,,,,,,;
+
+2024-11-08 09:29:50,047 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 00000001@SW:3461400,.000,.0000,.000,.0000,.00,.000000,.000,,,,;
+
+2024-11-08 09:29:50,109 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 000,.00000,.00000@SW:3535nnnnnn0000001,,,,,,,;
+
+2024-11-08 09:29:50,222 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '368200,.000,.000,.000,.000,.000-.2-.202;\n', with message: ,.0,0001S2124:200,.000,.00,.000000,.;@W:368200,.000,.000,.000,.000,.000-.2-.202;
+
+2024-11-08 09:29:50,225 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.0000.00000,0001021020001000000,,.000;\n', with message: 01,3.02.3@SW2126::.0000.00000,0001021020001000000,,.000;
+
+2024-11-08 09:29:50,262 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '80000000\r@SW', with message: ::80000000@SW:3651:,,,,,,,,,,,,;
+
+2024-11-08 09:29:50,363 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:50,471 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '100000000111,;\r@S2', with message: 37:,.00,.000,,.000,.000000,.000,.0000,.000,.00000@S2120:100000000111,;@S2:1941:.000,.000,.000000000,.;
+
+2024-11-08 09:29:50,669 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '1000000001,,,;\n', with message: a,,,,,.00.000,.000,.000,.00000000000001S2:3091400,.000,.000,.000,.0000,.000,.0000,.,.,.00000@S2130:1000000001,,,;
+
+2024-11-08 09:29:50,794 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: ,.00000,.00000@2133::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:51,010 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,.00.000,.000,.0,,,,,,,,,,,.000,.000,;\n', with message: ,@SW:3421:.000,.000,.00.000,.000,.0,,,,,,,,,,,.000,.000,;
+
+2024-11-08 09:29:51,077 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 000,,.000,.000,000,.000,.0000,.000,.00000@S23551:,,,,0,,,,,,,,;
+
+2024-11-08 09:29:51,186 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.00.000,.0000,.000,.0000,.000,.0000,.000,.00000\r@S2131', with message: 0nnnnnn000000,.000,.000,.000,.00000000000001S2131::,.00.000,.0000,.000,.0000,.000,.0000,.000,.00000@S2131:10000000011110;S2:32:200,.000,.000,.0000.000,.;
+
+2024-11-08 09:29:51,225 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.00.000,.000,.000,.000-.2-.2,.3\r@S2136', with message: 000001S2135::.000,.00.000,.000,.000,.000-.2-.2,.3@S2136::.5-59,95;
+
+2024-11-08 09:29:51,228 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:51,364 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000000000000001\r@W', with message: 0000@W2134::a,a,a,,,,,.000,.000,.000,.000000000000001@W:338:200,.000,.,.00000,.00000S213790nnnnnn000000,.000,00,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:51,386 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: .0,.0,,00@SW:3821:,,,,,,,,,,,,;
+
+2024-11-08 09:29:51,489 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:51,588 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',.0,00,.000,,.000,.000,,.000,.000,,.000,.0,.00000\r@S2142', with message: ,.0,.0,1S242::,.0,00,.000,,.000,.000,,.000,.000,,.000,.0,.00000@S2142:100000,,,,,,,,;
+
+2024-11-08 09:29:51,625 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: 'a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;\n', with message: ,.000000@2146::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:51,732 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,0000011110\r@W', with message: :3171:,,,0000011110@W:3111:.00,.00000,.0000000000@W:3170nnnnnn000000,.000,.000,.000,.0.0,.0,.0,.0,;
+
+2024-11-08 09:29:51,909 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,;\n', with message: .0,0,.000,,.000,.000,,.000,0000000,.000,.00000@SW:3301:,,,,,,,,,,,,;
+
+2024-11-08 09:29:52,016 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: ,.000,.000,.0000.00000@W:3450nna,n000000,.000,.000,.000,.0000000000000,;
+
+2024-11-08 09:29:52,138 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: 35100,.000,.0000,.000,.0000,.000,.0000,.000,.00000@S2144:10000000011110@S2145::a,,a,,00001,,,,,,,;S:3561:.000,.000,0,.0000000,.;
+
+2024-11-08 09:29:52,237 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.5-742.3\r@S2146', with message: 246::.5-742.3@S2146::.0000000,.000,,,,,,,,,,,,,,,.0100,.0@S2147:10000,,,,,,,,;
+
+2024-11-08 09:29:52,296 [ERROR] [MCU] Error reading line: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+2024-11-08 09:29:52,542 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '100.00000,.00000\rW11', with message: S:39:100.00000,.00000W11:.00,.00.00S9::,a,nn000000,.000,.000,.000,.00000000000001@W:37::400,.000,0,0,.000,.000,,.000,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:52,649 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '', with message: S2154:200,.000,.000,.0,.00000S2157::a,a,a,,,,,.000,.000,00,.000,.00000000000001@SW:3061400,.000,.000000.000,.0000,.,.000,,.000,.000,,,,;
+
+2024-11-08 09:29:52,748 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '3120nnnnnn000000,.000,.000,.000,.00000000000001\rS2155', with message: 00,,001111,0S2159:200,.000,.00,.0000.00000@W:3120nnnnnn000000,.000,.000,.000,.00000000000001S2155:200,.000,.00,.0000.00000@2157::a,a,a,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:52,751 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,,,,,0\n', with message: 000,.00000,00,.000,.0000,.000,.0000,.000,.00000@SW:3141:,,,,,,,,,,,,0
+
+2024-11-08 09:29:52,893 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '200,.000,00,.00000,0000000\r@W', with message: ,.00,.0000,.000,.00000@S2158:10000000,011110@2150:200,.000,00,.00000,0000000@W:3360nnnna,,,,,.000,.000,.000,.000,.0,.0,.0,.0,;
+
+2024-11-08 09:29:52,940 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:29:52,960 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.0000000000,,,,,,,,,,.0\r@2155', with message: ::.0000000000,,,,,,,,,,.0@2155:200,.000,0,.00000,.000000@2158::a,a,a,,,,,.000,.000,.,.000,.00000000000001@SW:3371400,000,.0000,.000,.0000,.000,.0000,.000,.00000@S2159:100,,,,,,,,,,;
+
+2024-11-08 09:29:53,059 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,.000,.000,.0000000000000000,.0,.000,;@SW', with message: :3451:.000,.000,.000,.000,.0000000000000000,.0,.000,;@SW:3471:.0000,.0.00000,0000000@:3430nnnnnn000000,.000,.000,.000,.0000000000.0,;
+
+2024-11-08 09:29:53,115 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .0,.000001@W:525nnnnnn0000001,,,,,,,;
+
+2024-11-08 09:29:53,169 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: .0000,.000,.0000,.000,.00000@S2159:100,,,,,,,,,,;
+
+2024-11-08 09:29:53,232 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.0-88,85;\n', with message: 0,.000,.000,.000,,,22,22,.3@S2156::.0-88,85;
+
+2024-11-08 09:29:53,272 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: ',,,,,,,,1110\r@SW', with message: :3711:,,,,,,,,1110@SW:37861,,,,,,,;
+
+2024-11-08 09:29:53,376 [ERROR] [NAVIGATION] Error parsing navigation info list index out of range, with message: 000,.000,.000,.000,.00000000000001@S21821400,.000,.0000,.000,.0000,.000,.0000,.000,.0000,;
+
+2024-11-08 09:29:53,397 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.000,0,.0000000,.;\n', with message: ,,,,,,0011110@W:15321:.000,.000,0,.0000000,.;
+
+2024-11-08 09:29:53,476 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,.00000,.0000.00000\r@W', with message: 000001@W:3861:.000,.00000,.0000.00000@W:3880nnnnnn000000,.000,.000,.000,.00000000000001@SW:3931400,..000000,.000,.0000,.000,.0000,.000,0,,,,;
+
+2024-11-08 09:29:53,689 [ERROR] [NAVIGATION] Error parsing navigation info invalid literal for int() with base 10: '.000,0000,.00000,0000000\r@SW2', with message: 305110000000011110S2163:200,00,.00000,.0000000000S213050nnnnnn000000,.000,.000,.000,.00000000000001W3031:.000,0000,.00000,0000000@SW2:136110:0:nan,nan,na,0,0,0,0,.0,.0,.0,.0,000,0.0,0.00,.00,0.00,0.00,0.000.00,1;
+
+2024-11-08 09:30:04,449 [INFO] [WIFI] Connecting to WiFi server...
+2024-11-08 09:30:04,450 [INFO] [LTE] Connecting to LTE server...
+2024-11-08 09:30:04,452 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2024-11-08 09:30:04,455 [INFO] [NAVIGATION] Starting Nav Info Service...
+2024-11-08 09:30:04,457 [INFO] [MCU] Starting MCU reader...
+2024-11-08 09:30:04,462 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2024-11-08 09:30:04,482 [ERROR] [MCU] Error reading line: 'utf-8' codec can't decode byte 0xfe in position 0: invalid start byte
+2024-11-08 09:30:07,537 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:30:14,481 [INFO] [WIFI] Connected to WiFi server
+2024-11-08 09:30:15,597 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:30:21,389 [INFO] [VEHICLE] Mode set to: 1
+2024-11-08 09:30:23,663 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:30:31,724 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:30:39,793 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:30:47,855 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:30:55,920 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:31:03,981 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:31:12,047 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:31:20,108 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:31:28,172 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:31:36,237 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:31:44,302 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:31:52,367 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:32:00,428 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:32:08,495 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:32:16,591 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:32:24,652 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:32:24,710 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2024-11-08 09:32:25,235 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2024-11-08 09:32:25,759 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2024-11-08 09:32:26,286 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2024-11-08 09:32:26,616 [ERROR] [WIFI] Error sending heartbeat: [Errno 32] Broken pipe
+2024-11-08 09:32:26,617 [INFO] [WIFI] Connecting to WiFi server...
+2024-11-08 09:33:29,018 [INFO] [WIFI] Connecting to WiFi server...
+2024-11-08 09:33:29,019 [INFO] [LTE] Connecting to LTE server...
+2024-11-08 09:33:29,020 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2024-11-08 09:33:29,022 [INFO] [NAVIGATION] Starting Nav Info Service...
+2024-11-08 09:33:29,023 [INFO] [MCU] Starting MCU reader...
+2024-11-08 09:33:29,031 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2024-11-08 09:33:29,049 [ERROR] [MCU] Error reading line: 'utf-8' codec can't decode byte 0x9f in position 0: invalid start byte
+2024-11-08 09:33:32,108 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:33:35,039 [INFO] [WIFI] Connected to WiFi server
+2024-11-08 09:33:40,173 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:33:42,484 [INFO] [VEHICLE] Mode set to: 1
+2024-11-08 09:33:48,238 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:33:56,300 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:34:04,368 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:34:12,428 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:34:20,492 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:34:28,557 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:34:36,623 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:34:44,686 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:34:52,758 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:35:00,849 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2024-11-08 09:35:08,910 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:30:23,379 [INFO] [WIFI] Connecting to WiFi server...
+2025-01-31 09:30:23,381 [INFO] [LTE] Connecting to LTE server...
+2025-01-31 09:30:23,382 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-01-31 09:30:23,382 [INFO] [NAVIGATION] Starting Nav Info Service...
+2025-01-31 09:30:23,383 [INFO] [MCU] Starting MCU reader...
+2025-01-31 09:30:23,398 [INFO] [WIFI] Connected to WiFi server
+2025-01-31 09:30:23,400 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-01-31 09:30:26,468 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:30:27,260 [INFO] [VEHICLE] Mode set to: 1
+2025-01-31 09:30:34,566 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:30:42,660 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:30:48,829 [ERROR] [WIFI] Error in WiFi server read: [Errno 9] Bad file descriptor
+2025-01-31 09:30:48,835 [INFO] [WIFI] Connecting to WiFi server...
+2025-01-31 09:31:53,704 [INFO] [WIFI] Connecting to WiFi server...
+2025-01-31 09:31:53,707 [INFO] [LTE] Connecting to LTE server...
+2025-01-31 09:31:53,708 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-01-31 09:31:53,711 [INFO] [WIFI] Connected to WiFi server
+2025-01-31 09:31:53,713 [INFO] [NAVIGATION] Starting Nav Info Service...
+2025-01-31 09:31:53,714 [INFO] [MCU] Starting MCU reader...
+2025-01-31 09:31:53,724 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-01-31 09:31:56,772 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:32:04,865 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:32:05,729 [ERROR] [WIFI] Error sending heartbeat: [Errno 32] Broken pipe
+2025-01-31 09:32:05,730 [INFO] [WIFI] Connecting to WiFi server...
+2025-01-31 09:32:10,887 [INFO] [WIFI] Connecting to WiFi server...
+2025-01-31 09:32:10,888 [INFO] [LTE] Connecting to LTE server...
+2025-01-31 09:32:10,890 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-01-31 09:32:10,897 [INFO] [NAVIGATION] Starting Nav Info Service...
+2025-01-31 09:32:10,897 [INFO] [MCU] Starting MCU reader...
+2025-01-31 09:32:10,909 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-01-31 09:32:13,991 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:32:14,919 [INFO] [WIFI] Connected to WiFi server
+2025-01-31 09:32:21,902 [INFO] [VEHICLE] Mode set to: 1
+2025-01-31 09:32:22,086 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:32:30,183 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:32:38,280 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:32:46,373 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:32:54,470 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:33:02,567 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-01-31 09:33:10,663 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.20.1
+2025-02-18 16:49:54,814 [INFO] [WIFI] Connecting to WiFi server...
+2025-02-18 16:49:54,815 [INFO] [LTE] Connecting to LTE server...
+2025-02-18 16:49:54,815 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-02-18 16:49:54,816 [INFO] [NAVIGATION] Starting Nav Info Service...
+2025-02-18 16:49:54,817 [INFO] [MCU] Starting MCU reader...
+2025-02-18 16:49:54,820 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-02-18 16:49:56,510 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-18 16:50:00,838 [INFO] [WIFI] Connected to WiFi server
+2025-02-18 16:50:02,655 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-19 14:00:53,473 [INFO] [WIFI] Connecting to WiFi server...
+2025-02-19 14:00:53,474 [INFO] [LTE] Connecting to LTE server...
+2025-02-19 14:00:53,476 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-02-19 14:00:53,478 [INFO] [NAVIGATION] Starting Nav Info Service...
+2025-02-19 14:00:53,481 [INFO] [MCU] Starting MCU reader...
+2025-02-19 14:00:53,495 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-02-19 14:00:53,609 [INFO] [LTE] Connected to LTE server
+2025-02-19 14:01:19,552 [INFO] [WIFI] Connected to WiFi server
+2025-02-19 14:01:26,582 [INFO] [VEHICLE] Mode set to: 1
+2025-02-19 14:02:55,530 [INFO] [VEHICLE] Mode set to: 1
+2025-02-19 14:03:27,146 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-02-19 14:03:27,671 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-02-19 14:03:28,193 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-02-19 14:03:28,701 [ERROR] [WIFI] Error sending heartbeat: [Errno 32] Broken pipe
+2025-02-19 14:03:28,703 [INFO] [WIFI] Connecting to WiFi server...
+2025-02-25 17:06:47,757 [INFO] [WIFI] Connecting to WiFi server...
+2025-02-25 17:06:47,758 [INFO] [LTE] Connecting to LTE server...
+2025-02-25 17:06:47,759 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-02-25 17:06:47,760 [INFO] [NAVIGATION] Starting Nav Info Service...
+2025-02-25 17:06:47,761 [INFO] [MCU] Starting MCU reader...
+2025-02-25 17:06:47,766 [INFO] [WIFI] Connected to WiFi server
+2025-02-25 17:06:47,773 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-02-25 17:06:48,390 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:06:51,893 [INFO] [VEHICLE] Mode set to: 1
+2025-02-25 17:06:54,535 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:07:00,679 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:07:06,821 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:07:12,964 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:07:19,108 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:07:25,252 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:07:31,398 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:07:37,545 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:07:43,686 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:07:49,833 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:07:55,975 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:08:02,116 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:08:08,260 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:08:14,406 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:08:20,554 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:08:26,693 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:08:32,838 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:08:38,984 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:08:45,129 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:08:51,269 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:08:57,413 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:09:03,558 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:09:09,703 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:09:15,849 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:09:21,989 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:09:28,132 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:09:34,282 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:09:40,421 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:09:46,567 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:09:52,709 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:09:58,854 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:10:05,000 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:10:11,144 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:10:17,284 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:10:23,432 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:10:29,577 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:10:35,717 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:10:41,861 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:10:48,008 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:10:54,148 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:11:00,298 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:11:06,440 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:11:12,582 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:11:18,724 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:11:24,870 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:11:31,016 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:11:37,156 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:11:43,304 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:11:49,448 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:11:55,588 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:12:01,732 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:12:07,877 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:12:14,022 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:12:20,166 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:12:26,310 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:12:32,452 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:12:38,601 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:12:44,746 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:12:50,884 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:12:57,039 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:13:03,177 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:13:09,316 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:13:15,462 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:13:21,605 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:13:27,748 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:13:33,894 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:13:40,036 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:13:46,180 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:13:52,324 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:13:58,469 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:14:04,613 [WARNING] [LTE SIGNAL] Unable to ssh Teltonika Router [Errno None] Unable to connect to port 22 on 192.168.1.1
+2025-02-25 17:14:07,607 [ERROR] [WIFI] Error in WiFi server read: [Errno 9] Bad file descriptor
+2025-03-18 09:50:19,043 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 09:50:19,073 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 09:53:46,617 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 09:53:46,618 [INFO] [MCU] Starting MCU reader...
+2025-03-18 09:53:46,630 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 09:55:46,696 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 09:55:46,699 [INFO] [MCU] Starting MCU reader...
+2025-03-18 09:55:46,726 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 09:56:37,399 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 09:56:37,400 [INFO] [MCU] Starting MCU reader...
+2025-03-18 09:56:37,423 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 09:59:10,750 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 09:59:10,752 [INFO] [MCU] Starting MCU reader...
+2025-03-18 09:59:10,774 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 10:00:48,907 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:00:49,430 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:00:49,953 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:00:50,475 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:01:29,556 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 10:01:29,559 [INFO] [MCU] Starting MCU reader...
+2025-03-18 10:01:29,587 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 10:02:15,003 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 10:02:15,004 [INFO] [MCU] Starting MCU reader...
+2025-03-18 10:02:15,031 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 10:04:49,544 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:04:50,068 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:04:50,591 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:04:51,111 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:05:14,345 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 10:05:14,346 [INFO] [MCU] Starting MCU reader...
+2025-03-18 10:05:14,371 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 10:08:08,741 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:08:09,263 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:08:09,785 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:08:10,310 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:08:10,832 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:08:11,355 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:10:49,553 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 10:10:49,554 [INFO] [MCU] Starting MCU reader...
+2025-03-18 10:10:49,573 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 10:36:37,687 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 10:36:37,702 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 10:38:23,571 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 10:38:23,572 [INFO] [MCU] Starting MCU reader...
+2025-03-18 10:38:23,592 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 10:44:48,741 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 10:44:48,743 [INFO] [MCU] Starting MCU reader...
+2025-03-18 10:44:48,772 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 10:45:28,716 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:45:29,239 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:45:29,762 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:45:30,283 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:45:30,804 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 10:46:59,923 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 10:46:59,926 [INFO] [MCU] Starting MCU reader...
+2025-03-18 10:46:59,939 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 10:58:34,580 [WARNING] [WIFI PING] Error sending ping: [Errno 9] Bad file descriptor
+2025-03-18 11:44:55,290 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 11:44:55,292 [INFO] [MCU] Starting MCU reader...
+2025-03-18 11:44:55,313 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 11:46:14,534 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 11:46:14,535 [INFO] [MCU] Starting MCU reader...
+2025-03-18 11:46:14,561 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 11:46:14,732 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:14,757 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:15,239 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:15,743 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:15,764 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:15,793 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:16,076 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:16,251 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:16,741 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:16,760 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:17,271 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:17,763 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:17,784 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:18,092 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:18,263 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:18,763 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:18,783 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:19,267 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:19,770 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:19,797 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:20,084 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:20,271 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:20,779 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:20,800 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:20,824 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:21,284 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:21,786 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:21,806 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:22,087 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:22,286 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:22,788 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:22,810 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:23,293 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:23,808 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:23,828 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:24,089 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:24,295 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:24,814 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:24,829 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:25,349 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:25,817 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:25,839 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:25,870 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:26,099 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:26,324 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:26,819 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:26,838 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:27,331 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:27,841 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:27,863 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:28,096 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:28,339 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:28,862 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:28,883 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:29,338 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:29,854 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:29,877 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:30,107 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:30,349 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:30,844 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:30,869 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:30,890 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:31,356 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:31,862 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:31,887 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:32,107 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:32,396 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:32,855 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:32,873 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:33,384 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:33,871 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:33,904 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:34,123 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:34,390 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:34,882 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:34,911 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:35,379 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:35,852 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:35,891 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:35,918 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:36,118 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:36,394 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:36,900 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:36,921 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:37,398 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:37,896 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:37,918 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:38,131 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:38,404 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:38,912 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:38,933 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:39,411 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:39,920 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:39,939 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:40,135 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:40,419 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:40,876 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:40,924 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:40,942 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:41,426 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:41,955 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:41,970 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:42,146 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:42,451 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:42,943 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:42,968 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:43,455 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:43,943 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:43,965 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:44,139 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:44,471 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:44,948 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:44,975 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:45,476 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:45,870 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:45,951 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:45,973 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:46,155 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:46,489 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:46,964 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:46,984 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:47,486 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:47,951 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:47,990 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:48,181 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:48,484 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:48,971 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:49,012 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:49,496 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:49,972 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:49,999 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:50,165 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:50,507 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:50,891 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:50,987 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:51,012 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:51,506 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:51,981 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:52,009 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:52,175 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:52,515 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:52,982 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:53,021 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:53,524 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:53,984 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:54,026 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:54,183 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:54,535 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:54,992 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:46:55,042 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:47:58,990 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 11:47:58,991 [INFO] [MCU] Starting MCU reader...
+2025-03-18 11:47:59,013 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 11:56:06,807 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 11:56:06,808 [INFO] [MCU] Starting MCU reader...
+2025-03-18 11:56:06,836 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 11:56:06,858 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:07,038 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:07,262 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:07,535 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:07,554 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:08,030 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:08,215 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:08,537 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:08,557 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:09,035 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:09,550 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:09,564 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:10,051 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:10,224 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:10,550 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:10,573 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:11,051 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:11,565 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:11,587 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:12,062 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:12,246 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:12,262 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:12,586 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 11:56:12,605 [ERROR] [MCU] Error sending LTE telemetry in mcu_reader: [Errno 22] Invalid argument
+2025-03-18 12:36:19,888 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 12:36:19,889 [INFO] [MCU] Starting MCU reader...
+2025-03-18 12:36:19,914 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 12:38:26,329 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 12:38:26,852 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 12:38:27,372 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 12:38:27,895 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 12:38:28,426 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 12:38:28,970 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 12:45:36,837 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 12:45:36,838 [INFO] [MCU] Starting MCU reader...
+2025-03-18 12:45:36,859 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 12:46:24,356 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 12:46:24,879 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 12:48:27,820 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 12:48:27,823 [INFO] [MCU] Starting MCU reader...
+2025-03-18 12:48:27,851 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 12:50:02,958 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 12:50:03,487 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:18:30,304 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 13:18:30,308 [INFO] [MCU] Starting MCU reader...
+2025-03-18 13:18:30,331 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 13:22:08,144 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 13:22:08,146 [INFO] [MCU] Starting MCU reader...
+2025-03-18 13:22:08,164 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 13:27:09,814 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 13:27:09,815 [INFO] [MCU] Starting MCU reader...
+2025-03-18 13:27:09,829 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 13:29:45,896 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:31:17,411 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 13:31:17,412 [INFO] [MCU] Starting MCU reader...
+2025-03-18 13:31:17,435 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 13:33:46,644 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:33:47,167 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:36:13,338 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 13:36:13,339 [INFO] [MCU] Starting MCU reader...
+2025-03-18 13:36:13,362 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 13:36:13,378 [ERROR] [MCU] Error reading line: 'utf-8' codec can't decode byte 0xf3 in position 1: invalid continuation byte
+2025-03-18 13:39:32,923 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:39:33,445 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:39:33,971 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:39:34,494 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:40:30,371 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-18 13:40:30,373 [INFO] [MCU] Starting MCU reader...
+2025-03-18 13:40:30,396 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-18 13:40:30,414 [ERROR] [MCU] Error reading line: 'utf-8' codec can't decode byte 0xd4 in position 2: invalid continuation byte
+2025-03-18 13:51:22,410 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:51:22,959 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:51:23,521 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:51:24,045 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:51:24,575 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-18 13:51:25,096 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 09:59:16,618 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 09:59:16,621 [INFO] [MCU] Starting MCU reader...
+2025-03-19 09:59:16,646 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 10:06:50,674 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 10:06:51,195 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 10:06:51,716 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 10:06:52,244 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 10:06:52,773 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 10:17:04,000 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 10:17:04,003 [INFO] [MCU] Starting MCU reader...
+2025-03-19 10:17:04,016 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 10:18:02,330 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 10:18:02,336 [INFO] [MCU] Starting MCU reader...
+2025-03-19 10:18:02,352 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 10:20:06,977 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 10:20:07,500 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 10:20:08,027 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 10:21:32,437 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 10:21:32,438 [INFO] [MCU] Starting MCU reader...
+2025-03-19 10:21:32,466 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 10:43:35,492 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 10:43:35,494 [INFO] [MCU] Starting MCU reader...
+2025-03-19 10:43:35,515 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 10:51:42,860 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 10:51:42,864 [INFO] [MCU] Starting MCU reader...
+2025-03-19 10:51:42,880 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 10:58:51,334 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 10:58:51,856 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:07:24,951 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:07:24,953 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:07:24,977 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:17:34,700 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:17:34,702 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:17:34,729 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:17:34,741 [ERROR] [MCU] Error reading line: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+2025-03-19 12:18:19,647 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:19:11,069 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:19:11,070 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:19:11,092 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:19:11,109 [ERROR] [MCU] Error reading line: 'utf-8' codec can't decode byte 0xfd in position 0: invalid start byte
+2025-03-19 12:20:24,588 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:20:24,591 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:20:24,616 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:22:31,158 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:22:31,161 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:22:31,187 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:28:42,408 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:28:42,409 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:28:42,434 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:31:02,179 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:31:02,707 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:31:03,232 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:32:40,188 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:32:40,193 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:32:40,220 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:32:40,238 [ERROR] [MCU] Error reading line: 'utf-8' codec can't decode byte 0xa5 in position 0: invalid start byte
+2025-03-19 12:33:30,819 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:34:56,769 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:34:56,770 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:34:56,791 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:35:43,113 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:35:43,638 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:35:44,164 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:35:44,686 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:36:51,254 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:36:51,258 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:36:51,280 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:37:55,957 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:37:56,476 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:37:56,996 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:43:48,186 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:43:48,187 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:43:48,213 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:44:49,949 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:44:50,471 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:44:50,995 [WARNING] [WIFI PING] Error sending ping: [Errno 32] Broken pipe
+2025-03-19 12:46:40,015 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 12:46:40,016 [INFO] [MCU] Starting MCU reader...
+2025-03-19 12:46:40,029 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 12:46:40,059 [ERROR] [MCU] Error reading line: 'utf-8' codec can't decode byte 0xd9 in position 0: invalid continuation byte
+2025-03-19 13:23:11,370 [INFO] [WIFI] Connecting to WiFi server...
+2025-03-19 13:23:11,373 [INFO] [LTE] Connecting to LTE server...
+2025-03-19 13:23:11,374 [INFO] [LTE SIGNAL] Starting LTE Signal Quality Checker...
+2025-03-19 13:23:11,374 [INFO] [WIFI] Connected to WiFi server
+2025-03-19 13:23:11,375 [INFO] [MCU] Starting MCU reader...
+2025-03-19 13:23:11,397 [INFO] [WIFI SIGNAL] Starting WiFi Signal Quality Checker...
+2025-03-19 13:23:13,014 [INFO] [LTE] Connected to LTE server
+2025-03-19 13:23:16,280 [INFO] [VEHICLE] Mode set to: 1
+2025-03-19 13:23:22,783 [INFO] [LTE CMD] Socket ready, Ground Control Station handling commands...
+2025-03-19 13:23:23,335 [INFO] [VEHICLE] Mode set to: 2
+2025-03-19 13:24:04,570 [INFO] [VEHICLE] Mode set to: 1
+2025-03-19 13:24:12,801 [ERROR] [LTE CMD] Error binding socket: [Errno 98] Address already in use
+2025-03-19 13:24:12,801 [INFO] [LTE CMD] Socket ready, Ground Control Station handling commands...
+2025-03-19 13:24:13,068 [INFO] [VEHICLE] Mode set to: 2
+2025-03-19 13:24:45,944 [INFO] [VEHICLE] Mode set to: 1
+2025-03-19 13:24:50,448 [ERROR] [WIFI] Error in WiFi server read: [Errno 104] Connection reset by peer
+2025-03-19 13:24:50,450 [INFO] [WIFI] Connecting to WiFi server...
